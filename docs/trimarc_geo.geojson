@@ -43866,6 +43866,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.675248,
+          38.239297
+        ]
+      },
+      "properties": {
+        "incident_id": "313553",
+        "route": "I-64",
+        "mm_start": 9.4,
+        "mm_end": 9.4,
+        "title": "I-64 East at MM 9.4 Approaching Cannons Lane in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0088.",
+        "pubDate": "Sat, 28 Nov 2026 20:38:45 GMT",
+        "first_seen": "2026-11-28T21:14:45Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.673457,
           38.238902
         ]
@@ -58599,6 +58619,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1252",
         "pubDate": "Thu, 26 Nov 2026 21:15:16 GMT",
         "first_seen": "2026-11-26T21:57:23Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.70105,
+          38.105447
+        ]
+      },
+      "properties": {
+        "incident_id": "313555",
+        "route": "I-65",
+        "mm_start": 124.5,
+        "mm_end": 124.5,
+        "title": "I-65 South at MM 124.5 Area of I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1252.",
+        "pubDate": "Sat, 28 Nov 2026 21:04:11 GMT",
+        "first_seen": "2026-11-28T21:14:45Z"
       }
     },
     {
@@ -80839,6 +80879,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0103",
         "pubDate": "Tue, 13 Oct 2026 23:03:48 GMT",
         "first_seen": "2026-10-14T00:32:12Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.559348,
+          38.321021
+        ]
+      },
+      "properties": {
+        "incident_id": "313543",
+        "route": "I-71",
+        "mm_start": 10.4,
+        "mm_end": 10.4,
+        "title": "I-71 South at MM 10.4 Approaching I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0103.",
+        "pubDate": "Sat, 28 Nov 2026 18:48:16 GMT",
+        "first_seen": "2026-11-28T21:14:45Z"
       }
     },
     {
