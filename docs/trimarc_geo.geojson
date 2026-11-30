@@ -51066,6 +51066,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.514375,
+          38.22277
+        ]
+      },
+      "properties": {
+        "incident_id": "313630",
+        "route": "I-64",
+        "mm_start": 18.4,
+        "mm_end": 18.4,
+        "title": "I-64 West at MM 18.4 Just Past I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_64_0189.",
+        "pubDate": "Mon, 30 Nov 2026 00:18:38 GMT",
+        "first_seen": "2026-11-30T01:22:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.512547,
           38.22283
         ]
@@ -65239,6 +65259,26 @@
         "description": "Construction / Road Work : The Kentucky Transportation Cabinet (KYTC) advises motorists of weekend lane closures on Interstate 65 South beginning Friday, Nov. 6, in Louisville. The right two lanes of I-65 South will be closed at mile marker 128 (near KY 1747 (Fern Valley Road) beginning at 6 p.m. on Friday, Nov. 6, through 11 a.m. on Sunday, Nov. 8, for concrete slab repairs. Nearby interstate ramps will remain open throughout the duration of the work. Motorists should heed signage, use caution when traveling through the work zone and plan for travel delays.",
         "pubDate": "Fri, 06 Nov 2026 23:00:00 GMT",
         "first_seen": "2026-11-07T08:54:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.712164,
+          38.14731
+        ]
+      },
+      "properties": {
+        "incident_id": "313629",
+        "route": "I-65",
+        "mm_start": 127.5,
+        "mm_end": 127.5,
+        "title": "I-65 South at MM 127.5 Area of Outer Loop Rd. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_65_1267.",
+        "pubDate": "Mon, 30 Nov 2026 00:10:36 GMT",
+        "first_seen": "2026-11-30T01:22:17Z"
       }
     },
     {
@@ -80979,6 +81019,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_841_0349",
         "pubDate": "Tue, 01 Sep 2026 18:53:49 GMT",
         "first_seen": "2026-09-01T19:58:14Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.566279,
+          38.319152
+        ]
+      },
+      "properties": {
+        "incident_id": "313628",
+        "route": "I-71",
+        "mm_start": 10.0,
+        "mm_end": 10.0,
+        "title": "I-71 South at MM 10.0 Before Chamberlain Ln. in Jefferson County",
+        "description": "Crash : METROSAFE REPORTS.",
+        "pubDate": "Mon, 30 Nov 2026 00:03:07 GMT",
+        "first_seen": "2026-11-30T01:22:17Z"
       }
     },
     {
