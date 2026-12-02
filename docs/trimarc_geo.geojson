@@ -22686,6 +22686,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.620119,
+          38.247559
+        ]
+      },
+      "properties": {
+        "incident_id": "313867",
+        "route": "I-264",
+        "mm_start": 19.6,
+        "mm_end": 19.6,
+        "title": "I-264 West at MM 19.6 Area of Shelbyville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0199",
+        "pubDate": "Wed, 02 Dec 2026 06:33:18 GMT",
+        "first_seen": "2026-12-02T11:07:21Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.619683,
           38.248966
         ]
@@ -77446,6 +77466,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.631441,
+          38.294088
+        ]
+      },
+      "properties": {
+        "incident_id": "313872",
+        "route": "I-71",
+        "mm_start": 6.0,
+        "mm_end": 6.0,
+        "title": "I-71 North at MM 6.0 North of I-264 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0055",
+        "pubDate": "Wed, 02 Dec 2026 10:45:20 GMT",
+        "first_seen": "2026-12-02T11:07:21Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.629771,
           38.294643
         ]
@@ -78139,6 +78179,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0074",
         "pubDate": "Sat, 22 Aug 2026 14:29:58 GMT",
         "first_seen": "2026-08-22T14:59:13Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.611475,
+          38.300817
+        ]
+      },
+      "properties": {
+        "incident_id": "313874",
+        "route": "I-71",
+        "mm_start": 7.2,
+        "mm_end": 7.2,
+        "title": "I-71 North at MM 7.2 Area of Barbour Ln in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0074",
+        "pubDate": "Wed, 02 Dec 2026 10:53:56 GMT",
+        "first_seen": "2026-12-02T11:07:21Z"
       }
     },
     {
