@@ -4006,6 +4006,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.82911,
+          38.195559
+        ]
+      },
+      "properties": {
+        "incident_id": "314158",
+        "route": "I-264",
+        "mm_start": 6.0,
+        "mm_end": 6.0,
+        "title": "I-264 West at MM 6.0 Area of Crums Ln in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0060",
+        "pubDate": "Fri, 04 Dec 2026 17:07:23 GMT",
+        "first_seen": "2026-12-04T17:17:08Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.82969,
           38.194184
         ]
@@ -10099,6 +10119,26 @@
         "description": "Crash : May be viewed on CCTV_05_264_0116",
         "pubDate": "Wed, 11 Nov 2026 21:10:20 GMT",
         "first_seen": "2026-11-11T23:27:59Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.716394,
+          38.191103
+        ]
+      },
+      "properties": {
+        "incident_id": "314134",
+        "route": "I-264",
+        "mm_start": 12.8,
+        "mm_end": 12.8,
+        "title": "I-264 East at MM 12.8 Before Poplar Level Road in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_264_0116",
+        "pubDate": "Fri, 04 Dec 2026 12:31:46 GMT",
+        "first_seen": "2026-12-04T17:17:08Z"
       }
     },
     {
