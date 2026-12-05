@@ -886,6 +886,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.805005,
+          38.261611
+        ]
+      },
+      "properties": {
+        "incident_id": "314308",
+        "route": "I-264",
+        "mm_start": 1.1,
+        "mm_end": 1.1,
+        "title": "I-264 West at MM 1.1 Just Past 32nd Street in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0016.",
+        "pubDate": "Sat, 05 Dec 2026 22:20:51 GMT",
+        "first_seen": "2026-12-05T22:57:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.805078,
           38.260169
         ]
@@ -11306,6 +11326,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.710076,
+          38.19394
+        ]
+      },
+      "properties": {
+        "incident_id": "314309",
+        "route": "I-264",
+        "mm_start": 13.2,
+        "mm_end": 13.2,
+        "title": "I-264 East at MM 13.2 Area of Poplar Level Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0133.",
+        "pubDate": "Sat, 05 Dec 2026 22:29:15 GMT",
+        "first_seen": "2026-12-05T22:57:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.708608,
           38.194818
         ]
@@ -20379,6 +20419,26 @@
         "description": "Crash : May be viewed on CCTV_05_264_0179.",
         "pubDate": "Tue, 17 Nov 2026 13:27:23 GMT",
         "first_seen": "2026-11-17T14:30:06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.637981,
+          38.2273
+        ]
+      },
+      "properties": {
+        "incident_id": "314312",
+        "route": "I-264",
+        "mm_start": 17.8,
+        "mm_end": 17.8,
+        "title": "I-264 West at MM 17.8 At Breckenridge Ln. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0179.",
+        "pubDate": "Sat, 05 Dec 2026 22:51:00 GMT",
+        "first_seen": "2026-12-05T22:57:57Z"
       }
     },
     {
@@ -48466,6 +48526,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.571172,
+          38.22249
+        ]
+      },
+      "properties": {
+        "incident_id": "314310",
+        "route": "I-64",
+        "mm_start": 15.3,
+        "mm_end": 15.3,
+        "title": "I-64 West at MM 15.3 Area of Hurstbourne Parkway in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0150.",
+        "pubDate": "Sat, 05 Dec 2026 22:41:39 GMT",
+        "first_seen": "2026-12-05T22:57:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.569347,
           38.222532
         ]
@@ -72059,6 +72139,26 @@
         "description": "Crash : May be viewed on CCTV_05_65_1330",
         "pubDate": "Wed, 23 Sep 2026 11:35:51 GMT",
         "first_seen": "2026-09-23T12:03:00Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.752193,
+          38.216412
+        ]
+      },
+      "properties": {
+        "incident_id": "314311",
+        "route": "I-65",
+        "mm_start": 133.2,
+        "mm_end": 133.2,
+        "title": "I-65 North at MM 133.2 Area of Eastern Parkway in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1330.",
+        "pubDate": "Sat, 05 Dec 2026 22:47:51 GMT",
+        "first_seen": "2026-12-05T22:57:57Z"
       }
     },
     {
