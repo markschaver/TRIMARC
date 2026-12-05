@@ -9066,6 +9066,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.729206,
+          38.190252
+        ]
+      },
+      "properties": {
+        "incident_id": "314268",
+        "route": "I-264",
+        "mm_start": 12.1,
+        "mm_end": 12.1,
+        "title": "I-264 West at MM 12.1 Area of I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0116.",
+        "pubDate": "Sat, 05 Dec 2026 11:59:59 GMT",
+        "first_seen": "2026-12-05T16:54:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.727374,
           38.190362
         ]
@@ -16506,6 +16526,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.667673,
+          38.212951
+        ]
+      },
+      "properties": {
+        "incident_id": "314270",
+        "route": "I-264",
+        "mm_start": 15.9,
+        "mm_end": 15.9,
+        "title": "I-264 West at MM 15.9 Area of Bardstown Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0156.",
+        "pubDate": "Sat, 05 Dec 2026 12:39:33 GMT",
+        "first_seen": "2026-12-05T16:54:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.666156,
           38.213765
         ]
@@ -20479,6 +20519,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0179",
         "pubDate": "Tue, 13 Oct 2026 04:26:08 GMT",
         "first_seen": "2026-10-13T08:29:24Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.636448,
+          38.228117
+        ]
+      },
+      "properties": {
+        "incident_id": "314263",
+        "route": "I-264",
+        "mm_start": 17.9,
+        "mm_end": 17.9,
+        "title": "I-264 West at MM 17.9 Area of Breckenridge Ln in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0179",
+        "pubDate": "Sat, 05 Dec 2026 10:47:53 GMT",
+        "first_seen": "2026-12-05T16:54:35Z"
       }
     },
     {
@@ -52926,6 +52986,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.495926,
+          38.222334
+        ]
+      },
+      "properties": {
+        "incident_id": "314269",
+        "route": "I-64",
+        "mm_start": 19.4,
+        "mm_end": 19.4,
+        "title": "I-64 West at MM 19.4 Area of I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0195.",
+        "pubDate": "Sat, 05 Dec 2026 12:18:27 GMT",
+        "first_seen": "2026-12-05T16:54:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.494095,
           38.222274
         ]
@@ -67726,6 +67806,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.720625,
+          38.164737
+        ]
+      },
+      "properties": {
+        "incident_id": "314287",
+        "route": "I-65",
+        "mm_start": 128.8,
+        "mm_end": 128.8,
+        "title": "I-65 South at MM 128.8 Area of Fern Valley Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1283.",
+        "pubDate": "Sat, 05 Dec 2026 16:24:42 GMT",
+        "first_seen": "2026-12-05T16:54:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.720588,
           38.166185
         ]
@@ -69539,6 +69639,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1297",
         "pubDate": "Sat, 07 Nov 2026 05:24:10 GMT",
         "first_seen": "2026-11-07T08:54:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.719892,
+          38.179025
+        ]
+      },
+      "properties": {
+        "incident_id": "314285",
+        "route": "I-65",
+        "mm_start": 129.8,
+        "mm_end": 129.8,
+        "title": "I-65 North at MM 129.8 Area of Grade Lane in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1297.",
+        "pubDate": "Sat, 05 Dec 2026 16:03:11 GMT",
+        "first_seen": "2026-12-05T16:54:35Z"
       }
     },
     {
