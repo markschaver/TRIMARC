@@ -6386,6 +6386,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.774983,
+          38.189237
+        ]
+      },
+      "properties": {
+        "incident_id": "314400",
+        "route": "I-264",
+        "mm_start": 9.6,
+        "mm_end": 9.6,
+        "title": "I-264 East at MM 9.6 Just Past Taylor Blvd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0093",
+        "pubDate": "Mon, 07 Dec 2026 12:25:25 GMT",
+        "first_seen": "2026-12-07T12:54:26Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.773156,
           38.189418
         ]
@@ -17266,6 +17286,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.661583,
+          38.216152
+        ]
+      },
+      "properties": {
+        "incident_id": "314402",
+        "route": "I-264",
+        "mm_start": 16.3,
+        "mm_end": 16.3,
+        "title": "I-264 East at MM 16.3 Approaching Taylorsville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0170",
+        "pubDate": "Mon, 07 Dec 2026 12:39:20 GMT",
+        "first_seen": "2026-12-07T12:54:26Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.660052,
           38.216945
         ]
@@ -21639,6 +21679,26 @@
         "description": "Abandoned Vehicle : May be viewed on CCTV_05_264_0179",
         "pubDate": "Thu, 15 Oct 2026 13:03:31 GMT",
         "first_seen": "2026-10-15T15:16:05Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.628896,
+          38.232231
+        ]
+      },
+      "properties": {
+        "incident_id": "314399",
+        "route": "I-264",
+        "mm_start": 18.4,
+        "mm_end": 18.4,
+        "title": "I-264 West at MM 18.4 Just Past I-64 in Jefferson County",
+        "description": "Crash : Metrosafe reports of a crash in the area",
+        "pubDate": "Mon, 07 Dec 2026 12:06:40 GMT",
+        "first_seen": "2026-12-07T12:54:26Z"
       }
     },
     {
@@ -73959,6 +74019,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1362.",
         "pubDate": "Sat, 07 Nov 2026 22:43:29 GMT",
         "first_seen": "2026-11-07T23:03:32Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.742995,
+          38.253901
+        ]
+      },
+      "properties": {
+        "incident_id": "314401",
+        "route": "I-65",
+        "mm_start": 136.1,
+        "mm_end": 136.1,
+        "title": "I-65 South at MM 136.1 Area of Market Street in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1362",
+        "pubDate": "Mon, 07 Dec 2026 12:26:49 GMT",
+        "first_seen": "2026-12-07T12:54:26Z"
       }
     },
     {
