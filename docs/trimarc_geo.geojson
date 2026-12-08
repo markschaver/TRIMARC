@@ -28226,6 +28226,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.642534,
+          38.118204
+        ]
+      },
+      "properties": {
+        "incident_id": "314509",
+        "route": "I-265",
+        "mm_start": 13.6,
+        "mm_end": 13.6,
+        "title": "I-265 East at MM 13.6 Just Past Smyrna Pkwy. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0135",
+        "pubDate": "Tue, 08 Dec 2026 02:19:49 GMT",
+        "first_seen": "2026-12-08T02:50:56Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.640734,
           38.118478
         ]
@@ -58326,6 +58346,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.421103,
+          38.218162
+        ]
+      },
+      "properties": {
+        "incident_id": "314500",
+        "route": "I-64",
+        "mm_start": 23.5,
+        "mm_end": 23.5,
+        "title": "I-64 East at MM 23.5 Between I-265 and Taylorsville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0238",
+        "pubDate": "Mon, 07 Dec 2026 23:58:48 GMT",
+        "first_seen": "2026-12-08T02:50:56Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.419282,
           38.218021
         ]
@@ -58459,6 +58499,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0238",
         "pubDate": "Tue, 20 Oct 2026 18:25:03 GMT",
         "first_seen": "2026-10-20T18:45:22Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.419282,
+          38.218021
+        ]
+      },
+      "properties": {
+        "incident_id": "314511",
+        "route": "I-64",
+        "mm_start": 23.6,
+        "mm_end": 23.6,
+        "title": "I-64 West at MM 23.6 Before I-265 and Taylorsville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0238",
+        "pubDate": "Tue, 08 Dec 2026 02:40:20 GMT",
+        "first_seen": "2026-12-08T02:50:56Z"
       }
     },
     {
