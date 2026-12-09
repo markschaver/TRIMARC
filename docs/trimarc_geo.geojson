@@ -73706,6 +73706,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.752738,
+          38.241992
+        ]
+      },
+      "properties": {
+        "incident_id": "314677",
+        "route": "I-65",
+        "mm_start": 135.0,
+        "mm_end": 135.0,
+        "title": "I-65 South at MM 135.0 Area of Broadway in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1348",
+        "pubDate": "Wed, 09 Dec 2026 11:35:05 GMT",
+        "first_seen": "2026-12-09T12:01:54Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.752516,
           38.243428
         ]
