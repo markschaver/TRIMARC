@@ -22326,6 +22326,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.622314,
+          38.240519
+        ]
+      },
+      "properties": {
+        "incident_id": "314813",
+        "route": "I-264",
+        "mm_start": 19.1,
+        "mm_end": 19.1,
+        "title": "I-264 East at MM 19.1 Area of Shelbyville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0199",
+        "pubDate": "Thu, 10 Dec 2026 15:08:41 GMT",
+        "first_seen": "2026-12-10T18:17:50Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.621875,
           38.241927
         ]
@@ -35679,6 +35699,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340",
         "pubDate": "Tue, 20 Oct 2026 13:28:01 GMT",
         "first_seen": "2026-10-20T14:30:10Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.563072,
+          38.30535
+        ]
+      },
+      "properties": {
+        "incident_id": "314822",
+        "route": "I-265",
+        "mm_start": 33.5,
+        "mm_end": 33.5,
+        "title": "I-265 North at MM 33.5 Just Past Westport Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
+        "pubDate": "Thu, 10 Dec 2026 17:41:24 GMT",
+        "first_seen": "2026-12-10T18:17:50Z"
       }
     },
     {
