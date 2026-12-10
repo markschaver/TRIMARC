@@ -15686,6 +15686,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.675179,
+          38.208745
+        ]
+      },
+      "properties": {
+        "incident_id": "314775",
+        "route": "I-264",
+        "mm_start": 15.4,
+        "mm_end": 15.4,
+        "title": "I-264 West at MM 15.4 Area of Bardstown rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0156",
+        "pubDate": "Thu, 10 Dec 2026 02:39:14 GMT",
+        "first_seen": "2026-12-10T03:06:23Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.673752,
           38.209668
         ]
@@ -44726,6 +44746,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.660861,
+          38.236426
+        ]
+      },
+      "properties": {
+        "incident_id": "314761",
+        "route": "I-64",
+        "mm_start": 10.2,
+        "mm_end": 10.2,
+        "title": "I-64 West at MM 10.2 Area of Cannons Ln in Jefferson County",
+        "description": "Crash : Metrosafe advises of a crash in the area.",
+        "pubDate": "Wed, 09 Dec 2026 23:40:01 GMT",
+        "first_seen": "2026-12-10T03:06:23Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.657305,
           38.235555
         ]
@@ -52799,6 +52839,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_64_0195.",
         "pubDate": "Sat, 17 Oct 2026 09:52:17 GMT",
         "first_seen": "2026-10-17T12:26:16Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.499582,
+          38.222449
+        ]
+      },
+      "properties": {
+        "incident_id": "314760",
+        "route": "I-64",
+        "mm_start": 19.2,
+        "mm_end": 19.2,
+        "title": "I-64 West at MM 19.2 Area of I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0195",
+        "pubDate": "Wed, 09 Dec 2026 23:16:21 GMT",
+        "first_seen": "2026-12-10T03:06:23Z"
       }
     },
     {
@@ -73559,6 +73619,26 @@
         "description": "Crash : May be viewed on CCTV_05_65_1348",
         "pubDate": "Tue, 22 Sep 2026 19:50:55 GMT",
         "first_seen": "2026-09-22T20:03:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.752109,
+          38.246313
+        ]
+      },
+      "properties": {
+        "incident_id": "314773",
+        "route": "I-65",
+        "mm_start": 134.8,
+        "mm_end": 135.8,
+        "title": "I-65 South between MM 135.8 and 134.8 Between Liberty Street and St. Catherine Street in Jefferson County",
+        "description": "Construction / Road Work : Overnight ramp and lane restrictions are scheduled this week as progress continues on the I-65 Central Corridor. Traffic on the new Interstate 65 bridge over Kentucky Street/Brook Street shifted back to its original configuration, as scheduled, this past weekend. Inclement weather prevented striping from being completed on southbound I-65 with associated closures scheduled this week to accommodate the work. Overnight Wednesday, Dec. 9 (Rain Date of Overnight Thursday, Dec. 10) One lane closed on southbound I-65 between Liberty and St. Catherine streets The ramps are expected to close around midnight on Wednesday and reopen by 5 a.m. Thursday. The lane restriction is expected to be in place from 9 p.m. Wednesday through 6 a.m. Thursday. Project information and updates can be found at I65CentralCorridor.com . While on the site, users can sign up to have project and traffic updates delivered to their inboxes or by text to their phones.",
+        "pubDate": "Thu, 10 Dec 2026 02:00:00 GMT",
+        "first_seen": "2026-12-10T03:06:23Z"
       }
     },
     {
