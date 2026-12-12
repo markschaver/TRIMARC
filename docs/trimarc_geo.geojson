@@ -1206,6 +1206,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.805653,
+          38.255852
+        ]
+      },
+      "properties": {
+        "incident_id": "314997",
+        "route": "I-264",
+        "mm_start": 1.5,
+        "mm_end": 1.5,
+        "title": "I-264 West at MM 1.5 Area of River Park Dr. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0016",
+        "pubDate": "Sat, 12 Dec 2026 00:08:06 GMT",
+        "first_seen": "2026-12-12T02:44:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.805929,
           38.254418
         ]
@@ -13539,6 +13559,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0145",
         "pubDate": "Thu, 29 Oct 2026 10:58:50 GMT",
         "first_seen": "2026-10-29T11:41:01Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.694361,
+          38.200913
+        ]
+      },
+      "properties": {
+        "incident_id": "314967",
+        "route": "I-264",
+        "mm_start": 14.2,
+        "mm_end": 14.2,
+        "title": "I-264 East at MM 14.2 At Newburg rd in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_264_0145",
+        "pubDate": "Fri, 11 Dec 2026 20:31:34 GMT",
+        "first_seen": "2026-12-12T02:44:11Z"
       }
     },
     {
@@ -34286,6 +34326,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.500545,
+          38.273583
+        ]
+      },
+      "properties": {
+        "incident_id": "314988",
+        "route": "I-265",
+        "mm_start": 29.0,
+        "mm_end": 29.0,
+        "title": "I-265 North at MM 29.0 Just Past Old Henry Rd. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
+        "pubDate": "Fri, 11 Dec 2026 22:36:03 GMT",
+        "first_seen": "2026-12-12T02:44:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.500405,
           38.275027
         ]
@@ -49479,6 +49539,26 @@
         "description": "Crash : May be viewed on CCTV_05_64_0171.",
         "pubDate": "Sun, 22 Nov 2026 20:32:34 GMT",
         "first_seen": "2026-11-22T21:04:42Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.549295,
+          38.223554
+        ]
+      },
+      "properties": {
+        "incident_id": "314966",
+        "route": "I-64",
+        "mm_start": 16.5,
+        "mm_end": 16.5,
+        "title": "I-64 East at MM 16.5 Approaching Blankenbaker Pkwy. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0171",
+        "pubDate": "Fri, 11 Dec 2026 20:30:07 GMT",
+        "first_seen": "2026-12-12T02:44:11Z"
       }
     },
     {
