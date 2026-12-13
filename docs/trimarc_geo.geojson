@@ -25066,8 +25066,208 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.697087,
-          38.11363
+          -85.692723,
+          38.112531
+        ]
+      },
+      "properties": {
+        "incident_id": "299437",
+        "route": "I-265",
+        "mm_start": 0.5,
+        "mm_end": 0.5,
+        "title": "I-265 East at MM 0.5 Just Past Dixie Highway in Jefferson County",
+        "description": "Crash : Incident reported in the area",
+        "pubDate": "Fri, 31 Jul 2026 11:52:43 GMT",
+        "first_seen": "2026-07-31T12:44:44Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.630959,
+          38.120388
+        ]
+      },
+      "properties": {
+        "incident_id": "300630",
+        "route": "I-265",
+        "mm_start": 4.0,
+        "mm_end": 4.0,
+        "title": "I-265 East at MM 4.0 Area of Stonestreet Rd in Jefferson County",
+        "description": "Crash : Metrosafe advises of a crash in the area",
+        "pubDate": "Mon, 10 Aug 2026 17:17:35 GMT",
+        "first_seen": "2026-08-10T18:04:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.590973,
+          38.139299
+        ]
+      },
+      "properties": {
+        "incident_id": "294278",
+        "route": "I-265",
+        "mm_start": 6.6,
+        "mm_end": 6.6,
+        "title": "I-265 West at MM 6.6 Area of Dixie Hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0065",
+        "pubDate": "Thu, 18 Jun 2026 11:25:53 GMT",
+        "first_seen": "2026-06-18T11:39:28Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.587645,
+          38.140491
+        ]
+      },
+      "properties": {
+        "incident_id": "305575",
+        "route": "I-265",
+        "mm_start": 6.8,
+        "mm_end": 6.8,
+        "title": "I-265 West at MM 6.8 Area of New Cut Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_841_0060.",
+        "pubDate": "Fri, 18 Sep 2026 12:21:23 GMT",
+        "first_seen": "2026-09-18T14:14:04Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.569611,
+          38.141565
+        ]
+      },
+      "properties": {
+        "incident_id": "312417",
+        "route": "I-265",
+        "mm_start": 7.8,
+        "mm_end": 7.8,
+        "title": "I-265 East at MM 7.8 Area of National Turnpike in Jefferson County",
+        "description": "Crash : Metro Safe reports a noninury accient ini the area",
+        "pubDate": "Tue, 17 Nov 2026 13:46:58 GMT",
+        "first_seen": "2026-11-17T14:30:06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.558927,
+          38.143608
+        ]
+      },
+      "properties": {
+        "incident_id": "312414",
+        "route": "I-265",
+        "mm_start": 8.4,
+        "mm_end": 8.4,
+        "title": "I-265 East at MM 8.4 Area of National Turnpike in Jefferson County",
+        "description": "Crash : Metro Safe Report anon injury in the area",
+        "pubDate": "Tue, 17 Nov 2026 13:28:34 GMT",
+        "first_seen": "2026-11-17T14:30:06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.546586,
+          38.146419
+        ]
+      },
+      "properties": {
+        "incident_id": "308598",
+        "route": "I-265",
+        "mm_start": 9.1,
+        "mm_end": 9.1,
+        "title": "I-265 West at MM 9.1 Area of I-65 in Jefferson County",
+        "description": "Abandoned Vehicle : Metro Safe reports a vandalized vehicle in the area",
+        "pubDate": "Wed, 14 Oct 2026 13:58:53 GMT",
+        "first_seen": "2026-10-14T15:30:55Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.544825,
+          38.146822
+        ]
+      },
+      "properties": {
+        "incident_id": "299583",
+        "route": "I-265",
+        "mm_start": 9.2,
+        "mm_end": 9.2,
+        "title": "I-265 East at MM 9.2 Approaching I-65 in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_65_1252.",
+        "pubDate": "Sat, 01 Aug 2026 15:35:25 GMT",
+        "first_seen": "2026-08-01T15:51:44Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.544825,
+          38.146822
+        ]
+      },
+      "properties": {
+        "incident_id": "300580",
+        "route": "I-265",
+        "mm_start": 9.2,
+        "mm_end": 9.2,
+        "title": "I-265 East at MM 9.2 Approaching Preston Hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_265_0117.",
+        "pubDate": "Mon, 10 Aug 2026 08:42:31 GMT",
+        "first_seen": "2026-08-10T09:48:52Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.535114,
+          38.153248
+        ]
+      },
+      "properties": {
+        "incident_id": "313581",
+        "route": "I-265",
+        "mm_start": 9.9,
+        "mm_end": 9.9,
+        "title": "I-265 West at MM 9.9 Area of I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1252.",
+        "pubDate": "Sun, 29 Nov 2026 12:03:06 GMT",
+        "first_seen": "2026-11-29T19:03:14Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.527163,
+          38.15927
         ]
       },
       "properties": {
@@ -25086,8 +25286,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.53383,
+          38.154282
+        ]
+      },
+      "properties": {
+        "incident_id": "295587",
+        "route": "I-265",
+        "mm_start": 10.0,
+        "mm_end": 10.0,
+        "title": "I-265 West at MM 10.0 At I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be veiwed on CCTV_05_65_1252.",
+        "pubDate": "Tue, 30 Jun 2026 17:22:33 GMT",
+        "first_seen": "2026-06-30T17:41:10Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25106,8 +25326,68 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.700581,
-          38.114505
+          -85.53383,
+          38.154282
+        ]
+      },
+      "properties": {
+        "incident_id": "309279",
+        "route": "I-265",
+        "mm_start": 10.0,
+        "mm_end": 10.0,
+        "title": "I-265 East at MM 10.0 Area of I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1252",
+        "pubDate": "Tue, 20 Oct 2026 14:03:41 GMT",
+        "first_seen": "2026-10-20T14:30:10Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.532523,
+          38.155306
+        ]
+      },
+      "properties": {
+        "incident_id": "295445",
+        "route": "I-265",
+        "mm_start": 10.1,
+        "mm_end": 10.1,
+        "title": "I-265 West at MM 10.1 Area of I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1252",
+        "pubDate": "Mon, 29 Jun 2026 12:01:14 GMT",
+        "first_seen": "2026-06-29T12:36:39Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.532523,
+          38.155306
+        ]
+      },
+      "properties": {
+        "incident_id": "298076",
+        "route": "I-265",
+        "mm_start": 10.1,
+        "mm_end": 10.1,
+        "title": "I-265 West at MM 10.1 Area of I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1252",
+        "pubDate": "Tue, 21 Jul 2026 11:03:39 GMT",
+        "first_seen": "2026-07-21T11:39:34Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.529843,
+          38.157292
         ]
       },
       "properties": {
@@ -25126,8 +25406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.700581,
-          38.114505
+          -85.529843,
+          38.157292
         ]
       },
       "properties": {
@@ -25146,8 +25426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.698834,
-          38.114067
+          -85.528503,
+          38.158281
         ]
       },
       "properties": {
@@ -25166,8 +25446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.698834,
-          38.114067
+          -85.528503,
+          38.158281
         ]
       },
       "properties": {
@@ -25186,8 +25466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.697087,
-          38.11363
+          -85.527163,
+          38.15927
         ]
       },
       "properties": {
@@ -25206,8 +25486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.697087,
-          38.11363
+          -85.527163,
+          38.15927
         ]
       },
       "properties": {
@@ -25226,8 +25506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.697087,
-          38.11363
+          -85.527163,
+          38.15927
         ]
       },
       "properties": {
@@ -25246,8 +25526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.697087,
-          38.11363
+          -85.527163,
+          38.15927
         ]
       },
       "properties": {
@@ -25266,8 +25546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.697087,
-          38.11363
+          -85.527163,
+          38.15927
         ]
       },
       "properties": {
@@ -25286,8 +25566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25306,8 +25586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25326,8 +25606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25346,8 +25626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25366,8 +25646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25386,8 +25666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25406,8 +25686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69534,
-          38.113192
+          -85.525823,
+          38.160259
         ]
       },
       "properties": {
@@ -25426,8 +25706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25446,8 +25726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25466,8 +25746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25486,8 +25766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25506,8 +25786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25526,8 +25806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.69098,
-          38.112089
+          -85.522719,
+          38.16292
         ]
       },
       "properties": {
@@ -25546,8 +25826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25566,8 +25846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.693594,
-          38.112753
+          -85.524487,
+          38.161251
         ]
       },
       "properties": {
@@ -25586,8 +25866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.691851,
-          38.11231
+          -85.523269,
+          38.162338
         ]
       },
       "properties": {
@@ -25606,8 +25886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.691851,
-          38.11231
+          -85.523269,
+          38.162338
         ]
       },
       "properties": {
@@ -25626,8 +25906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.691851,
-          38.11231
+          -85.523269,
+          38.162338
         ]
       },
       "properties": {
@@ -25646,8 +25926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.690109,
-          38.111868
+          -85.52221,
+          38.163528
         ]
       },
       "properties": {
@@ -25666,8 +25946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25686,8 +25966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25706,8 +25986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25726,8 +26006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25746,8 +26026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25766,8 +26046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25786,8 +26066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25806,8 +26086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.688366,
-          38.111426
+          -85.521341,
+          38.16479
         ]
       },
       "properties": {
@@ -25826,8 +26106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.686623,
-          38.110983
+          -85.520585,
+          38.166114
         ]
       },
       "properties": {
@@ -25846,8 +26126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25866,8 +26146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25886,8 +26166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25906,8 +26186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25926,8 +26206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25946,8 +26226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25966,8 +26246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -25986,8 +26266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -26006,8 +26286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.684876,
-          38.11056
+          -85.51983,
+          38.167439
         ]
       },
       "properties": {
@@ -26026,8 +26306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26046,8 +26326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26066,8 +26346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26086,8 +26366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26106,8 +26386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.676676,
-          38.11026
+          -85.516443,
+          38.173388
         ]
       },
       "properties": {
@@ -26126,8 +26406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26146,8 +26426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26166,8 +26446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.68309,
-          38.110268
+          -85.519077,
+          38.168761
         ]
       },
       "properties": {
@@ -26186,8 +26466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26206,8 +26486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26226,8 +26506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26246,8 +26526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26266,8 +26546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26286,8 +26566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26306,8 +26586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26326,8 +26606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26346,8 +26626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26366,8 +26646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26386,8 +26666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26406,8 +26686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26426,8 +26706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26446,8 +26726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.681269,
-          38.110106
+          -85.518327,
+          38.170082
         ]
       },
       "properties": {
@@ -26466,8 +26746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.679431,
-          38.110063
+          -85.517576,
+          38.171404
         ]
       },
       "properties": {
@@ -26486,8 +26766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.679431,
-          38.110063
+          -85.517576,
+          38.171404
         ]
       },
       "properties": {
@@ -26506,8 +26786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.679431,
-          38.110063
+          -85.517576,
+          38.171404
         ]
       },
       "properties": {
@@ -26526,8 +26806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.679431,
-          38.110063
+          -85.517576,
+          38.171404
         ]
       },
       "properties": {
@@ -26546,8 +26826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.666371,
-          38.113241
+          -85.509265,
+          38.179913
         ]
       },
       "properties": {
@@ -26566,8 +26846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.679431,
-          38.110063
+          -85.517576,
+          38.171404
         ]
       },
       "properties": {
@@ -26586,8 +26866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.677593,
-          38.110162
+          -85.516823,
+          38.172726
         ]
       },
       "properties": {
@@ -26606,8 +26886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.677593,
-          38.110162
+          -85.516823,
+          38.172726
         ]
       },
       "properties": {
@@ -26626,8 +26906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.677593,
-          38.110162
+          -85.516823,
+          38.172726
         ]
       },
       "properties": {
@@ -26646,8 +26926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.675769,
-          38.110392
+          -85.51604,
+          38.174029
         ]
       },
       "properties": {
@@ -26666,8 +26946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.675769,
-          38.110392
+          -85.51604,
+          38.174029
         ]
       },
       "properties": {
@@ -26686,8 +26966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.673994,
-          38.110746
+          -85.515003,
+          38.175225
         ]
       },
       "properties": {
@@ -26706,8 +26986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.673994,
-          38.110746
+          -85.515003,
+          38.175225
         ]
       },
       "properties": {
@@ -26726,8 +27006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.673994,
-          38.110746
+          -85.515003,
+          38.175225
         ]
       },
       "properties": {
@@ -26746,8 +27026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.673994,
-          38.110746
+          -85.515003,
+          38.175225
         ]
       },
       "properties": {
@@ -26766,8 +27046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.672264,
-          38.111231
+          -85.513736,
+          38.176283
         ]
       },
       "properties": {
@@ -26786,8 +27066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.672264,
-          38.111231
+          -85.513736,
+          38.176283
         ]
       },
       "properties": {
@@ -26806,8 +27086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.672264,
-          38.111231
+          -85.513736,
+          38.176283
         ]
       },
       "properties": {
@@ -26826,8 +27106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.672264,
-          38.111231
+          -85.513736,
+          38.176283
         ]
       },
       "properties": {
@@ -26846,8 +27126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.670573,
-          38.111794
+          -85.512422,
+          38.177293
         ]
       },
       "properties": {
@@ -26866,8 +27146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.670573,
-          38.111794
+          -85.512422,
+          38.177293
         ]
       },
       "properties": {
@@ -26886,8 +27166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.670573,
-          38.111794
+          -85.512422,
+          38.177293
         ]
       },
       "properties": {
@@ -26906,8 +27186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.670573,
-          38.111794
+          -85.512422,
+          38.177293
         ]
       },
       "properties": {
@@ -26926,8 +27206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.670573,
-          38.111794
+          -85.512422,
+          38.177293
         ]
       },
       "properties": {
@@ -26946,8 +27226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.670573,
-          38.111794
+          -85.512422,
+          38.177293
         ]
       },
       "properties": {
@@ -26966,8 +27246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.668893,
-          38.112367
+          -85.511108,
+          38.178303
         ]
       },
       "properties": {
@@ -26986,8 +27266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.668893,
-          38.112367
+          -85.511108,
+          38.178303
         ]
       },
       "properties": {
@@ -27006,8 +27286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.668893,
-          38.112367
+          -85.511108,
+          38.178303
         ]
       },
       "properties": {
@@ -27026,8 +27306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.668893,
-          38.112367
+          -85.511108,
+          38.178303
         ]
       },
       "properties": {
@@ -27046,8 +27326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.667211,
-          38.112949
+          -85.50982,
+          38.179335
         ]
       },
       "properties": {
@@ -27066,8 +27346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.667211,
-          38.112949
+          -85.50982,
+          38.179335
         ]
       },
       "properties": {
@@ -27086,8 +27366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.667211,
-          38.112949
+          -85.50982,
+          38.179335
         ]
       },
       "properties": {
@@ -27106,8 +27386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.66553,
-          38.113532
+          -85.508807,
+          38.180538
         ]
       },
       "properties": {
@@ -27126,8 +27406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.66553,
-          38.113532
+          -85.508807,
+          38.180538
         ]
       },
       "properties": {
@@ -27146,8 +27426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.66553,
-          38.113532
+          -85.508807,
+          38.180538
         ]
       },
       "properties": {
@@ -27166,8 +27446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27186,8 +27466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27206,8 +27486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27226,8 +27506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27246,8 +27526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27266,8 +27546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27286,8 +27566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27306,8 +27586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27326,8 +27606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27346,8 +27626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.663848,
-          38.114115
+          -85.508247,
+          38.181911
         ]
       },
       "properties": {
@@ -27366,8 +27646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.662167,
-          38.114697
+          -85.508164,
+          38.183357
         ]
       },
       "properties": {
@@ -27386,8 +27666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.662167,
-          38.114697
+          -85.508164,
+          38.183357
         ]
       },
       "properties": {
@@ -27406,8 +27686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.662167,
-          38.114697
+          -85.508164,
+          38.183357
         ]
       },
       "properties": {
@@ -27426,8 +27706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.660477,
-          38.115243
+          -85.508375,
+          38.184796
         ]
       },
       "properties": {
@@ -27446,8 +27726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.660477,
-          38.115243
+          -85.508375,
+          38.184796
         ]
       },
       "properties": {
@@ -27466,8 +27746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.656936,
-          38.115977
+          -85.508869,
+          38.18767
         ]
       },
       "properties": {
@@ -27486,8 +27766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.655135,
-          38.116249
+          -85.509001,
+          38.189112
         ]
       },
       "properties": {
@@ -27506,8 +27786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.655135,
-          38.116249
+          -85.509001,
+          38.189112
         ]
       },
       "properties": {
@@ -27526,8 +27806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.653334,
-          38.116521
+          -85.508957,
+          38.190559
         ]
       },
       "properties": {
@@ -27546,8 +27826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.653334,
-          38.116521
+          -85.508957,
+          38.190559
         ]
       },
       "properties": {
@@ -27566,8 +27846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.653334,
-          38.116521
+          -85.508957,
+          38.190559
         ]
       },
       "properties": {
@@ -27586,8 +27866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.651533,
-          38.116793
+          -85.50875,
+          38.191998
         ]
       },
       "properties": {
@@ -27606,8 +27886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.651533,
-          38.116793
+          -85.50875,
+          38.191998
         ]
       },
       "properties": {
@@ -27626,8 +27906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.651533,
-          38.116793
+          -85.50875,
+          38.191998
         ]
       },
       "properties": {
@@ -27646,8 +27926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.651533,
-          38.116793
+          -85.50875,
+          38.191998
         ]
       },
       "properties": {
@@ -27666,8 +27946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27686,8 +27966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27706,8 +27986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27726,8 +28006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27746,8 +28026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27766,8 +28046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27786,8 +28066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27806,8 +28086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27826,8 +28106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.649731,
-          38.117066
+          -85.508505,
+          38.193434
         ]
       },
       "properties": {
@@ -27846,8 +28126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.647931,
-          38.117341
+          -85.508256,
+          38.194871
         ]
       },
       "properties": {
@@ -27866,8 +28146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.647931,
-          38.117341
+          -85.508256,
+          38.194871
         ]
       },
       "properties": {
@@ -27886,8 +28166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.647931,
-          38.117341
+          -85.508256,
+          38.194871
         ]
       },
       "properties": {
@@ -27906,8 +28186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.647931,
-          38.117341
+          -85.508256,
+          38.194871
         ]
       },
       "properties": {
@@ -27926,8 +28206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.646131,
-          38.117624
+          -85.508033,
+          38.196309
         ]
       },
       "properties": {
@@ -27946,8 +28226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.646131,
-          38.117624
+          -85.508033,
+          38.196309
         ]
       },
       "properties": {
@@ -27966,8 +28246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.646131,
-          38.117624
+          -85.508033,
+          38.196309
         ]
       },
       "properties": {
@@ -27986,8 +28266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.646131,
-          38.117624
+          -85.508033,
+          38.196309
         ]
       },
       "properties": {
@@ -28006,8 +28286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.646131,
-          38.117624
+          -85.508033,
+          38.196309
         ]
       },
       "properties": {
@@ -28026,8 +28306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.646131,
-          38.117624
+          -85.508033,
+          38.196309
         ]
       },
       "properties": {
@@ -28046,8 +28326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28066,8 +28346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28086,8 +28366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28106,8 +28386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28126,8 +28406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28146,8 +28426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28166,8 +28446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28186,8 +28466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28206,8 +28486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28226,8 +28506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28246,8 +28526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.644333,
-          38.117922
+          -85.507872,
+          38.19775
         ]
       },
       "properties": {
@@ -28266,8 +28546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.642534,
-          38.118204
+          -85.507733,
+          38.199194
         ]
       },
       "properties": {
@@ -28286,8 +28566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.642534,
-          38.118204
+          -85.507733,
+          38.199194
         ]
       },
       "properties": {
@@ -28306,8 +28586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.642534,
-          38.118204
+          -85.507733,
+          38.199194
         ]
       },
       "properties": {
@@ -28326,8 +28606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.642534,
-          38.118204
+          -85.507733,
+          38.199194
         ]
       },
       "properties": {
@@ -28346,8 +28626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.642534,
-          38.118204
+          -85.507733,
+          38.199194
         ]
       },
       "properties": {
@@ -28366,8 +28646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.642534,
-          38.118204
+          -85.507733,
+          38.199194
         ]
       },
       "properties": {
@@ -28386,8 +28666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28406,8 +28686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28426,8 +28706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28446,8 +28726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28466,8 +28746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28486,8 +28766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28506,8 +28786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28526,8 +28806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.640734,
-          38.118478
+          -85.507594,
+          38.200638
         ]
       },
       "properties": {
@@ -28546,8 +28826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28566,8 +28846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28586,8 +28866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28606,8 +28886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28626,8 +28906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28646,8 +28926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28666,8 +28946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28686,8 +28966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28706,8 +28986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28726,8 +29006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.638934,
-          38.118752
+          -85.507455,
+          38.202082
         ]
       },
       "properties": {
@@ -28746,8 +29026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.637132,
-          38.119027
+          -85.507317,
+          38.203526
         ]
       },
       "properties": {
@@ -28766,8 +29046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.637132,
-          38.119027
+          -85.507317,
+          38.203526
         ]
       },
       "properties": {
@@ -28786,8 +29066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.637132,
-          38.119027
+          -85.507317,
+          38.203526
         ]
       },
       "properties": {
@@ -28806,8 +29086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.635338,
-          38.11931
+          -85.507178,
+          38.204969
         ]
       },
       "properties": {
@@ -28826,8 +29106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.635338,
-          38.11931
+          -85.507178,
+          38.204969
         ]
       },
       "properties": {
@@ -28846,8 +29126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.635338,
-          38.11931
+          -85.507178,
+          38.204969
         ]
       },
       "properties": {
@@ -28866,8 +29146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.63358,
-          38.119705
+          -85.507039,
+          38.206413
         ]
       },
       "properties": {
@@ -28886,8 +29166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.63358,
-          38.119705
+          -85.507039,
+          38.206413
         ]
       },
       "properties": {
@@ -28906,8 +29186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.63183,
-          38.120162
+          -85.5069,
+          38.207857
         ]
       },
       "properties": {
@@ -28926,8 +29206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.63183,
-          38.120162
+          -85.5069,
+          38.207857
         ]
       },
       "properties": {
@@ -28946,8 +29226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -28966,8 +29246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -28986,8 +29266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -29006,8 +29286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -29026,8 +29306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -29046,8 +29326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -29066,8 +29346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.630088,
-          38.120613
+          -85.506761,
+          38.209301
         ]
       },
       "properties": {
@@ -29086,8 +29366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.628346,
-          38.121065
+          -85.506633,
+          38.210752
         ]
       },
       "properties": {
@@ -29106,8 +29386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.628346,
-          38.121065
+          -85.506633,
+          38.210752
         ]
       },
       "properties": {
@@ -29126,8 +29406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.628346,
-          38.121065
+          -85.506633,
+          38.210752
         ]
       },
       "properties": {
@@ -29146,8 +29426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.626604,
-          38.121516
+          -85.506515,
+          38.2122
         ]
       },
       "properties": {
@@ -29166,8 +29446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.624862,
-          38.121967
+          -85.506388,
+          38.213639
         ]
       },
       "properties": {
@@ -29186,8 +29466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.621377,
-          38.122869
+          -85.506107,
+          38.21653
         ]
       },
       "properties": {
@@ -29206,8 +29486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.621377,
-          38.122869
+          -85.506107,
+          38.21653
         ]
       },
       "properties": {
@@ -29226,8 +29506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.621377,
-          38.122869
+          -85.506107,
+          38.21653
         ]
       },
       "properties": {
@@ -29246,8 +29526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.621377,
-          38.122869
+          -85.506107,
+          38.21653
         ]
       },
       "properties": {
@@ -29266,8 +29546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.619635,
-          38.123321
+          -85.505973,
+          38.217975
         ]
       },
       "properties": {
@@ -29286,8 +29566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.617892,
-          38.123775
+          -85.505832,
+          38.219421
         ]
       },
       "properties": {
@@ -29306,8 +29586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.610942,
-          38.125637
+          -85.505275,
+          38.225198
         ]
       },
       "properties": {
@@ -29326,8 +29606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.609286,
-          38.126257
+          -85.505137,
+          38.226648
         ]
       },
       "properties": {
@@ -29346,8 +29626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.609286,
-          38.126257
+          -85.505137,
+          38.226648
         ]
       },
       "properties": {
@@ -29366,8 +29646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.607707,
-          38.127
+          -85.504994,
+          38.2281
         ]
       },
       "properties": {
@@ -29386,8 +29666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.596581,
-          38.135598
+          -85.503818,
+          38.240361
         ]
       },
       "properties": {
@@ -29406,8 +29686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.602296,
-          38.130886
+          -85.504443,
+          38.233865
         ]
       },
       "properties": {
@@ -29426,8 +29706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.595946,
-          38.136122
+          -85.503748,
+          38.241084
         ]
       },
       "properties": {
@@ -29446,8 +29726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.595946,
-          38.136122
+          -85.503748,
+          38.241084
         ]
       },
       "properties": {
@@ -29466,8 +29746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.593266,
-          38.138086
+          -85.503468,
+          38.243976
         ]
       },
       "properties": {
@@ -29486,8 +29766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.593266,
-          38.138086
+          -85.503468,
+          38.243976
         ]
       },
       "properties": {
@@ -29506,8 +29786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.59176,
-          38.138919
+          -85.503329,
+          38.245422
         ]
       },
       "properties": {
@@ -29526,8 +29806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.59176,
-          38.138919
+          -85.503329,
+          38.245422
         ]
       },
       "properties": {
@@ -29546,8 +29826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.59176,
-          38.138919
+          -85.503329,
+          38.245422
         ]
       },
       "properties": {
@@ -29566,8 +29846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.59176,
-          38.138919
+          -85.503329,
+          38.245422
         ]
       },
       "properties": {
@@ -29586,8 +29866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.59176,
-          38.138919
+          -85.503329,
+          38.245422
         ]
       },
       "properties": {
@@ -29606,8 +29886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.59176,
-          38.138919
+          -85.503329,
+          38.245422
         ]
       },
       "properties": {
@@ -29626,8 +29906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29646,8 +29926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29666,8 +29946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29686,8 +29966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29706,8 +29986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29726,8 +30006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29746,8 +30026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.590171,
-          38.139639
+          -85.503188,
+          38.246868
         ]
       },
       "properties": {
@@ -29766,8 +30046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.588497,
-          38.140239
+          -85.503048,
+          38.248314
         ]
       },
       "properties": {
@@ -29786,8 +30066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.588497,
-          38.140239
+          -85.503048,
+          38.248314
         ]
       },
       "properties": {
@@ -29806,8 +30086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.586775,
-          38.14072
+          -85.502903,
+          38.249756
         ]
       },
       "properties": {
@@ -29826,8 +30106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.586775,
-          38.14072
+          -85.502903,
+          38.249756
         ]
       },
       "properties": {
@@ -29846,8 +30126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.586775,
-          38.14072
+          -85.502903,
+          38.249756
         ]
       },
       "properties": {
@@ -29866,8 +30146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.585033,
-          38.141174
+          -85.502751,
+          38.251197
         ]
       },
       "properties": {
@@ -29886,8 +30166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.583286,
-          38.141626
+          -85.50259,
+          38.252638
         ]
       },
       "properties": {
@@ -29906,8 +30186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.583286,
-          38.141626
+          -85.50259,
+          38.252638
         ]
       },
       "properties": {
@@ -29926,8 +30206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.583286,
-          38.141626
+          -85.50259,
+          38.252638
         ]
       },
       "properties": {
@@ -29946,8 +30226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.581515,
-          38.141976
+          -85.502438,
+          38.25408
         ]
       },
       "properties": {
@@ -29966,8 +30246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.581515,
-          38.141976
+          -85.502438,
+          38.25408
         ]
       },
       "properties": {
@@ -29986,8 +30266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.581515,
-          38.141976
+          -85.502438,
+          38.25408
         ]
       },
       "properties": {
@@ -30006,8 +30286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30026,8 +30306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30046,8 +30326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30066,8 +30346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30086,8 +30366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30106,8 +30386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30126,8 +30406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30146,8 +30426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30166,8 +30446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57968,
-          38.141974
+          -85.502297,
+          38.255525
         ]
       },
       "properties": {
@@ -30186,8 +30466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.577849,
-          38.141865
+          -85.502157,
+          38.25697
         ]
       },
       "properties": {
@@ -30206,8 +30486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.577849,
-          38.141865
+          -85.502157,
+          38.25697
         ]
       },
       "properties": {
@@ -30226,8 +30506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.577849,
-          38.141865
+          -85.502157,
+          38.25697
         ]
       },
       "properties": {
@@ -30246,8 +30526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57602,
-          38.141757
+          -85.50202,
+          38.258413
         ]
       },
       "properties": {
@@ -30266,8 +30546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57602,
-          38.141757
+          -85.50202,
+          38.258413
         ]
       },
       "properties": {
@@ -30286,8 +30566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57602,
-          38.141757
+          -85.50202,
+          38.258413
         ]
       },
       "properties": {
@@ -30306,8 +30586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57602,
-          38.141757
+          -85.50202,
+          38.258413
         ]
       },
       "properties": {
@@ -30326,8 +30606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57602,
-          38.141757
+          -85.50202,
+          38.258413
         ]
       },
       "properties": {
@@ -30346,8 +30626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.57602,
-          38.141757
+          -85.50202,
+          38.258413
         ]
       },
       "properties": {
@@ -30366,8 +30646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.572365,
-          38.141545
+          -85.501741,
+          38.261302
         ]
       },
       "properties": {
@@ -30386,8 +30666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.572365,
-          38.141545
+          -85.501741,
+          38.261302
         ]
       },
       "properties": {
@@ -30406,8 +30686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.572365,
-          38.141545
+          -85.501741,
+          38.261302
         ]
       },
       "properties": {
@@ -30426,8 +30706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.572365,
-          38.141545
+          -85.501741,
+          38.261302
         ]
       },
       "properties": {
@@ -30446,8 +30726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.572365,
-          38.141545
+          -85.501741,
+          38.261302
         ]
       },
       "properties": {
@@ -30466,8 +30746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.570526,
-          38.141526
+          -85.501599,
+          38.262747
         ]
       },
       "properties": {
@@ -30486,8 +30766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.570526,
-          38.141526
+          -85.501599,
+          38.262747
         ]
       },
       "properties": {
@@ -30506,8 +30786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.570526,
-          38.141526
+          -85.501599,
+          38.262747
         ]
       },
       "properties": {
@@ -30526,8 +30806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.570526,
-          38.141526
+          -85.501599,
+          38.262747
         ]
       },
       "properties": {
@@ -30546,8 +30826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504787,
-          38.230262
+          -85.609179,
+          38.319638
         ]
       },
       "properties": {
@@ -30566,8 +30846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.570526,
-          38.141526
+          -85.501599,
+          38.262747
         ]
       },
       "properties": {
@@ -30586,8 +30866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.570526,
-          38.141526
+          -85.501599,
+          38.262747
         ]
       },
       "properties": {
@@ -30606,8 +30886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.56869,
-          38.141633
+          -85.501457,
+          38.264192
         ]
       },
       "properties": {
@@ -30626,8 +30906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.565098,
-          38.142212
+          -85.501175,
+          38.267082
         ]
       },
       "properties": {
@@ -30646,8 +30926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.561574,
-          38.143008
+          -85.500895,
+          38.269971
         ]
       },
       "properties": {
@@ -30666,8 +30946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.552751,
-          38.145009
+          -85.500195,
+          38.277194
         ]
       },
       "properties": {
@@ -30686,8 +30966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.552751,
-          38.145009
+          -85.500195,
+          38.277194
         ]
       },
       "properties": {
@@ -30706,8 +30986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.552751,
-          38.145009
+          -85.500195,
+          38.277194
         ]
       },
       "properties": {
@@ -30726,8 +31006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.547466,
-          38.146217
+          -85.50012,
+          38.281522
         ]
       },
       "properties": {
@@ -30746,8 +31026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.545705,
-          38.14662
+          -85.50078,
+          38.282863
         ]
       },
       "properties": {
@@ -30766,8 +31046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.540251,
-          38.149112
+          -85.505924,
+          38.285593
         ]
       },
       "properties": {
@@ -30786,8 +31066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.543948,
-          38.14704
+          -85.501888,
+          38.284024
         ]
       },
       "properties": {
@@ -30806,8 +31086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.540899,
-          38.148596
+          -85.505021,
+          38.285454
         ]
       },
       "properties": {
@@ -30826,8 +31106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.538323,
-          38.150663
+          -85.508656,
+          38.285883
         ]
       },
       "properties": {
@@ -30846,8 +31126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.537039,
-          38.151697
+          -85.51048,
+          38.286074
         ]
       },
       "properties": {
@@ -30866,8 +31146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.537039,
-          38.151697
+          -85.51048,
+          38.286074
         ]
       },
       "properties": {
@@ -30886,8 +31166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.537039,
-          38.151697
+          -85.51048,
+          38.286074
         ]
       },
       "properties": {
@@ -30906,8 +31186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.537039,
-          38.151697
+          -85.51048,
+          38.286074
         ]
       },
       "properties": {
@@ -30926,8 +31206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.533189,
-          38.154799
+          -85.515956,
+          38.286638
         ]
       },
       "properties": {
@@ -30946,8 +31226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.531853,
-          38.155809
+          -85.517778,
+          38.286825
         ]
       },
       "properties": {
@@ -30966,8 +31246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.529173,
-          38.157787
+          -85.521415,
+          38.287204
         ]
       },
       "properties": {
@@ -30986,8 +31266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.526493,
-          38.159764
+          -85.525077,
+          38.287573
         ]
       },
       "properties": {
@@ -31006,8 +31286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.523856,
-          38.161781
+          -85.528714,
+          38.287946
         ]
       },
       "properties": {
@@ -31026,8 +31306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.520963,
-          38.165452
+          -85.534053,
+          38.288974
         ]
       },
       "properties": {
@@ -31046,8 +31326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.517951,
-          38.170743
+          -85.540008,
+          38.292349
         ]
       },
       "properties": {
@@ -31066,8 +31346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.517951,
-          38.170743
+          -85.540008,
+          38.292349
         ]
       },
       "properties": {
@@ -31086,8 +31366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.517201,
-          38.172064
+          -85.541444,
+          38.293255
         ]
       },
       "properties": {
@@ -31106,8 +31386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.515558,
-          38.174648
+          -85.544316,
+          38.295068
         ]
       },
       "properties": {
@@ -31126,8 +31406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508469,
-          38.181213
+          -85.552915,
+          38.300514
         ]
       },
       "properties": {
@@ -31146,8 +31426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508148,
-          38.18263
+          -85.554349,
+          38.301419
         ]
       },
       "properties": {
@@ -31166,8 +31446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508256,
-          38.184078
+          -85.555783,
+          38.302324
         ]
       },
       "properties": {
@@ -31186,8 +31466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508256,
-          38.184078
+          -85.555783,
+          38.302324
         ]
       },
       "properties": {
@@ -31206,8 +31486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508256,
-          38.184078
+          -85.555783,
+          38.302324
         ]
       },
       "properties": {
@@ -31226,8 +31506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508754,
-          38.186952
+          -85.558892,
+          38.303867
         ]
       },
       "properties": {
@@ -31246,8 +31526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508958,
-          38.188389
+          -85.560549,
+          38.304483
         ]
       },
       "properties": {
@@ -31266,8 +31546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508958,
-          38.188389
+          -85.560549,
+          38.304483
         ]
       },
       "properties": {
@@ -31286,8 +31566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508958,
-          38.188389
+          -85.560549,
+          38.304483
         ]
       },
       "properties": {
@@ -31306,8 +31586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508995,
-          38.189833
+          -85.562231,
+          38.305056
         ]
       },
       "properties": {
@@ -31326,8 +31606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50887,
-          38.19128
+          -85.563912,
+          38.305645
         ]
       },
       "properties": {
@@ -31346,8 +31626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50887,
-          38.19128
+          -85.563912,
+          38.305645
         ]
       },
       "properties": {
@@ -31366,8 +31646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50887,
-          38.19128
+          -85.563912,
+          38.305645
         ]
       },
       "properties": {
@@ -31386,8 +31666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50887,
-          38.19128
+          -85.563912,
+          38.305645
         ]
       },
       "properties": {
@@ -31406,8 +31686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50887,
-          38.19128
+          -85.563912,
+          38.305645
         ]
       },
       "properties": {
@@ -31426,8 +31706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50887,
-          38.19128
+          -85.563912,
+          38.305645
         ]
       },
       "properties": {
@@ -31446,8 +31726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508629,
-          38.192716
+          -85.565593,
+          38.306237
         ]
       },
       "properties": {
@@ -31466,8 +31746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508629,
-          38.192716
+          -85.565593,
+          38.306237
         ]
       },
       "properties": {
@@ -31486,8 +31766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508629,
-          38.192716
+          -85.565593,
+          38.306237
         ]
       },
       "properties": {
@@ -31506,8 +31786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.508629,
-          38.192716
+          -85.565593,
+          38.306237
         ]
       },
       "properties": {
@@ -31526,8 +31806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507594,
-          38.200638
+          -85.574035,
+          38.310599
         ]
       },
       "properties": {
@@ -31546,8 +31826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50838,
-          38.194153
+          -85.567234,
+          38.306882
         ]
       },
       "properties": {
@@ -31566,8 +31846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50838,
-          38.194153
+          -85.567234,
+          38.306882
         ]
       },
       "properties": {
@@ -31586,8 +31866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50838,
-          38.194153
+          -85.567234,
+          38.306882
         ]
       },
       "properties": {
@@ -31606,8 +31886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507941,
-          38.197028
+          -85.570301,
+          38.308487
         ]
       },
       "properties": {
@@ -31626,8 +31906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507941,
-          38.197028
+          -85.570301,
+          38.308487
         ]
       },
       "properties": {
@@ -31646,8 +31926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507664,
-          38.199916
+          -85.573288,
+          38.310177
         ]
       },
       "properties": {
@@ -31666,8 +31946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507664,
-          38.199916
+          -85.573288,
+          38.310177
         ]
       },
       "properties": {
@@ -31686,8 +31966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507525,
-          38.20136
+          -85.574781,
+          38.31102
         ]
       },
       "properties": {
@@ -31706,8 +31986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507386,
-          38.202804
+          -85.576267,
+          38.311864
         ]
       },
       "properties": {
@@ -31726,8 +32006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507247,
-          38.204247
+          -85.577755,
+          38.312712
         ]
       },
       "properties": {
@@ -31746,8 +32026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507108,
-          38.205691
+          -85.579244,
+          38.313563
         ]
       },
       "properties": {
@@ -31766,8 +32046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.507108,
-          38.205691
+          -85.579244,
+          38.313563
         ]
       },
       "properties": {
@@ -31786,8 +32066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506454,
-          38.212919
+          -85.587415,
+          38.316794
         ]
       },
       "properties": {
@@ -31806,8 +32086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506454,
-          38.212919
+          -85.587415,
+          38.316794
         ]
       },
       "properties": {
@@ -31826,8 +32106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506454,
-          38.212919
+          -85.587415,
+          38.316794
         ]
       },
       "properties": {
@@ -31846,8 +32126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506454,
-          38.212919
+          -85.587415,
+          38.316794
         ]
       },
       "properties": {
@@ -31866,8 +32146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506454,
-          38.212919
+          -85.587415,
+          38.316794
         ]
       },
       "properties": {
@@ -31886,8 +32166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506454,
-          38.212919
+          -85.587415,
+          38.316794
         ]
       },
       "properties": {
@@ -31906,8 +32186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506319,
-          38.21436
+          -85.589213,
+          38.317092
         ]
       },
       "properties": {
@@ -31926,8 +32206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506176,
-          38.215807
+          -85.591031,
+          38.317294
         ]
       },
       "properties": {
@@ -31946,8 +32226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506176,
-          38.215807
+          -85.591031,
+          38.317294
         ]
       },
       "properties": {
@@ -31966,8 +32246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506176,
-          38.215807
+          -85.591031,
+          38.317294
         ]
       },
       "properties": {
@@ -31986,8 +32266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506176,
-          38.215807
+          -85.591031,
+          38.317294
         ]
       },
       "properties": {
@@ -32006,8 +32286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506041,
-          38.217253
+          -85.592848,
+          38.317488
         ]
       },
       "properties": {
@@ -32026,8 +32306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506041,
-          38.217253
+          -85.592848,
+          38.317488
         ]
       },
       "properties": {
@@ -32046,8 +32326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506041,
-          38.217253
+          -85.592848,
+          38.317488
         ]
       },
       "properties": {
@@ -32066,8 +32346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.506041,
-          38.217253
+          -85.592848,
+          38.317488
         ]
       },
       "properties": {
@@ -32086,8 +32366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505901,
-          38.218699
+          -85.594673,
+          38.317699
         ]
       },
       "properties": {
@@ -32106,8 +32386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505901,
-          38.218699
+          -85.594673,
+          38.317699
         ]
       },
       "properties": {
@@ -32126,8 +32406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505762,
-          38.220143
+          -85.596493,
+          38.317914
         ]
       },
       "properties": {
@@ -32146,8 +32426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505622,
-          38.221588
+          -85.598307,
+          38.318129
         ]
       },
       "properties": {
@@ -32166,8 +32446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505622,
-          38.221588
+          -85.598307,
+          38.318129
         ]
       },
       "properties": {
@@ -32186,8 +32466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505622,
-          38.221588
+          -85.598307,
+          38.318129
         ]
       },
       "properties": {
@@ -32206,8 +32486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505622,
-          38.221588
+          -85.598307,
+          38.318129
         ]
       },
       "properties": {
@@ -32226,8 +32506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32246,8 +32526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32266,8 +32546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32286,8 +32566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32306,8 +32586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32326,8 +32606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32346,8 +32626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50546,
-          38.223025
+          -85.600142,
+          38.318342
         ]
       },
       "properties": {
@@ -32366,8 +32646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505345,
-          38.224474
+          -85.601959,
+          38.318557
         ]
       },
       "properties": {
@@ -32386,8 +32666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505345,
-          38.224474
+          -85.601959,
+          38.318557
         ]
       },
       "properties": {
@@ -32406,8 +32686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505345,
-          38.224474
+          -85.601959,
+          38.318557
         ]
       },
       "properties": {
@@ -32426,8 +32706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505345,
-          38.224474
+          -85.601959,
+          38.318557
         ]
       },
       "properties": {
@@ -32446,8 +32726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505345,
-          38.224474
+          -85.601959,
+          38.318557
         ]
       },
       "properties": {
@@ -32466,8 +32746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505345,
-          38.224474
+          -85.601959,
+          38.318557
         ]
       },
       "properties": {
@@ -32486,8 +32766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505206,
-          38.225923
+          -85.603776,
+          38.318772
         ]
       },
       "properties": {
@@ -32506,8 +32786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505206,
-          38.225923
+          -85.603776,
+          38.318772
         ]
       },
       "properties": {
@@ -32526,8 +32806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505206,
-          38.225923
+          -85.603776,
+          38.318772
         ]
       },
       "properties": {
@@ -32546,8 +32826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505206,
-          38.225923
+          -85.603776,
+          38.318772
         ]
       },
       "properties": {
@@ -32566,8 +32846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505065,
-          38.227375
+          -85.605598,
+          38.318992
         ]
       },
       "properties": {
@@ -32586,8 +32866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505065,
-          38.227375
+          -85.605598,
+          38.318992
         ]
       },
       "properties": {
@@ -32606,8 +32886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505065,
-          38.227375
+          -85.605598,
+          38.318992
         ]
       },
       "properties": {
@@ -32626,8 +32906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505065,
-          38.227375
+          -85.605598,
+          38.318992
         ]
       },
       "properties": {
@@ -32646,8 +32926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.505065,
-          38.227375
+          -85.605598,
+          38.318992
         ]
       },
       "properties": {
@@ -32666,8 +32946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504925,
-          38.228821
+          -85.607402,
+          38.319281
         ]
       },
       "properties": {
@@ -32686,8 +32966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504787,
-          38.230262
+          -85.609179,
+          38.319638
         ]
       },
       "properties": {
@@ -32706,8 +32986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504787,
-          38.230262
+          -85.609179,
+          38.319638
         ]
       },
       "properties": {
@@ -32726,8 +33006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504787,
-          38.230262
+          -85.609179,
+          38.319638
         ]
       },
       "properties": {
@@ -32746,8 +33026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504787,
-          38.230262
+          -85.609179,
+          38.319638
         ]
       },
       "properties": {
@@ -32766,8 +33046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504649,
-          38.231703
+          -85.610932,
+          38.32007
         ]
       },
       "properties": {
@@ -32786,8 +33066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504649,
-          38.231703
+          -85.610932,
+          38.32007
         ]
       },
       "properties": {
@@ -32806,8 +33086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504649,
-          38.231703
+          -85.610932,
+          38.32007
         ]
       },
       "properties": {
@@ -32826,8 +33106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504374,
-          38.234586
+          -85.61435,
+          38.321144
         ]
       },
       "properties": {
@@ -32846,8 +33126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504236,
-          38.236027
+          -85.616004,
+          38.321782
         ]
       },
       "properties": {
@@ -32866,8 +33146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504236,
-          38.236027
+          -85.616004,
+          38.321782
         ]
       },
       "properties": {
@@ -32886,8 +33166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504236,
-          38.236027
+          -85.616004,
+          38.321782
         ]
       },
       "properties": {
@@ -32906,8 +33186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504236,
-          38.236027
+          -85.616004,
+          38.321782
         ]
       },
       "properties": {
@@ -32926,8 +33206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504236,
-          38.236027
+          -85.616004,
+          38.321782
         ]
       },
       "properties": {
@@ -32946,8 +33226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -32966,8 +33246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -32986,8 +33266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33006,8 +33286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33026,8 +33306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33046,8 +33326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33066,8 +33346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33086,8 +33366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33106,8 +33386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.504098,
-          38.237469
+          -85.617614,
+          38.322495
         ]
       },
       "properties": {
@@ -33126,8 +33406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503958,
-          38.238915
+          -85.61916,
+          38.32327
         ]
       },
       "properties": {
@@ -33146,8 +33426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503958,
-          38.238915
+          -85.61916,
+          38.32327
         ]
       },
       "properties": {
@@ -33166,8 +33446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503958,
-          38.238915
+          -85.61916,
+          38.32327
         ]
       },
       "properties": {
@@ -33186,8 +33466,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503958,
-          38.238915
+          -85.61916,
+          38.32327
         ]
       },
       "properties": {
@@ -33206,8 +33486,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503958,
-          38.238915
+          -85.61916,
+          38.32327
         ]
       },
       "properties": {
@@ -33226,8 +33506,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503818,
-          38.240361
+          -85.620652,
+          38.324122
         ]
       },
       "properties": {
@@ -33246,8 +33526,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503818,
-          38.240361
+          -85.620652,
+          38.324122
         ]
       },
       "properties": {
@@ -33266,8 +33546,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503678,
-          38.241807
+          -85.622087,
+          38.325034
         ]
       },
       "properties": {
@@ -33286,8 +33566,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503678,
-          38.241807
+          -85.622087,
+          38.325034
         ]
       },
       "properties": {
@@ -33306,8 +33586,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503678,
-          38.241807
+          -85.622087,
+          38.325034
         ]
       },
       "properties": {
@@ -33326,8 +33606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503678,
-          38.241807
+          -85.622087,
+          38.325034
         ]
       },
       "properties": {
@@ -33346,8 +33626,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503678,
-          38.241807
+          -85.622087,
+          38.325034
         ]
       },
       "properties": {
@@ -33366,8 +33646,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503398,
-          38.244699
+          -85.624767,
+          38.327007
         ]
       },
       "properties": {
@@ -33386,8 +33666,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503398,
-          38.244699
+          -85.624767,
+          38.327007
         ]
       },
       "properties": {
@@ -33406,8 +33686,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503398,
-          38.244699
+          -85.624767,
+          38.327007
         ]
       },
       "properties": {
@@ -33426,8 +33706,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503398,
-          38.244699
+          -85.624767,
+          38.327007
         ]
       },
       "properties": {
@@ -33446,8 +33726,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503398,
-          38.244699
+          -85.624767,
+          38.327007
         ]
       },
       "properties": {
@@ -33466,8 +33746,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503398,
-          38.244699
+          -85.624767,
+          38.327007
         ]
       },
       "properties": {
@@ -33486,8 +33766,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503258,
-          38.246145
+          -85.626027,
+          38.32807
         ]
       },
       "properties": {
@@ -33506,8 +33786,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.503118,
-          38.247591
+          -85.627279,
+          38.329132
         ]
       },
       "properties": {
@@ -33526,8 +33806,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502976,
-          38.249036
+          -85.628534,
+          38.330192
         ]
       },
       "properties": {
@@ -33546,8 +33826,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502976,
-          38.249036
+          -85.628534,
+          38.330192
         ]
       },
       "properties": {
@@ -33566,8 +33846,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502976,
-          38.249036
+          -85.628534,
+          38.330192
         ]
       },
       "properties": {
@@ -33586,8 +33866,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502976,
-          38.249036
+          -85.628534,
+          38.330192
         ]
       },
       "properties": {
@@ -33606,8 +33886,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502831,
-          38.250476
+          -85.62978,
+          38.331261
         ]
       },
       "properties": {
@@ -33626,8 +33906,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502831,
-          38.250476
+          -85.62978,
+          38.331261
         ]
       },
       "properties": {
@@ -33646,8 +33926,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502831,
-          38.250476
+          -85.62978,
+          38.331261
         ]
       },
       "properties": {
@@ -33666,8 +33946,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50251,
-          38.253358
+          -85.632281,
+          38.333386
         ]
       },
       "properties": {
@@ -33686,8 +33966,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50251,
-          38.253358
+          -85.632281,
+          38.333386
         ]
       },
       "properties": {
@@ -33706,8 +33986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50251,
-          38.253358
+          -85.632281,
+          38.333386
         ]
       },
       "properties": {
@@ -33726,8 +34006,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.502368,
-          38.254803
+          -85.633529,
+          38.334446
         ]
       },
       "properties": {
@@ -33746,8 +34026,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501953,
-          38.259134
+          -85.63727,
+          38.337647
         ]
       },
       "properties": {
@@ -33766,8 +34046,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501953,
-          38.259134
+          -85.63727,
+          38.337647
         ]
       },
       "properties": {
@@ -33786,8 +34066,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501953,
-          38.259134
+          -85.63727,
+          38.337647
         ]
       },
       "properties": {
@@ -33806,8 +34086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501953,
-          38.259134
+          -85.63727,
+          38.337647
         ]
       },
       "properties": {
@@ -33826,8 +34106,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501953,
-          38.259134
+          -85.63727,
+          38.337647
         ]
       },
       "properties": {
@@ -33846,8 +34126,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501811,
-          38.260579
+          -85.638517,
+          38.338716
         ]
       },
       "properties": {
@@ -33866,8 +34146,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501811,
-          38.260579
+          -85.638517,
+          38.338716
         ]
       },
       "properties": {
@@ -33886,8 +34166,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501811,
-          38.260579
+          -85.638517,
+          38.338716
         ]
       },
       "properties": {
@@ -33906,8 +34186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501811,
-          38.260579
+          -85.638517,
+          38.338716
         ]
       },
       "properties": {
@@ -33926,8 +34206,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50167,
-          38.262024
+          -85.639765,
+          38.339785
         ]
       },
       "properties": {
@@ -33946,8 +34226,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50167,
-          38.262024
+          -85.639765,
+          38.339785
         ]
       },
       "properties": {
@@ -33966,8 +34246,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50167,
-          38.262024
+          -85.639765,
+          38.339785
         ]
       },
       "properties": {
@@ -33986,8 +34266,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.50167,
-          38.262024
+          -85.639765,
+          38.339785
         ]
       },
       "properties": {
@@ -34006,8 +34286,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501528,
-          38.26347
+          -85.641013,
+          38.340854
         ]
       },
       "properties": {
@@ -34026,8 +34306,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501244,
-          38.26636
+          -85.643494,
+          38.342985
         ]
       },
       "properties": {
@@ -34046,8 +34326,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501528,
-          38.26347
+          -85.641013,
+          38.340854
         ]
       },
       "properties": {
@@ -34066,8 +34346,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501386,
-          38.264915
+          -85.642254,
+          38.341918
         ]
       },
       "properties": {
@@ -34086,8 +34366,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501386,
-          38.264915
+          -85.642254,
+          38.341918
         ]
       },
       "properties": {
@@ -34106,8 +34386,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501244,
-          38.26636
+          -85.643494,
+          38.342985
         ]
       },
       "properties": {
@@ -34126,8 +34406,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501244,
-          38.26636
+          -85.643494,
+          38.342985
         ]
       },
       "properties": {
@@ -34146,8 +34426,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501244,
-          38.26636
+          -85.643494,
+          38.342985
         ]
       },
       "properties": {
@@ -34166,8 +34446,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -85.501244,
-          38.26636
+          -85.643494,
+          38.342985
         ]
       },
       "properties": {
@@ -34179,2126 +34459,6 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_06_265_0287",
         "pubDate": "Mon, 28 Sep 2026 22:20:04 GMT",
         "first_seen": "2026-09-28T23:31:40Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500965,
-          38.269249
-        ]
-      },
-      "properties": {
-        "incident_id": "296533",
-        "route": "I-265",
-        "mm_start": 28.7,
-        "mm_end": 28.7,
-        "title": "I-265 North at MM 28.7 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Wed, 08 Jul 2026 20:57:04 GMT",
-        "first_seen": "2026-07-08T21:10:33Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500965,
-          38.269249
-        ]
-      },
-      "properties": {
-        "incident_id": "298376",
-        "route": "I-265",
-        "mm_start": 28.7,
-        "mm_end": 28.7,
-        "title": "I-265 North at MM 28.7 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Thu, 23 Jul 2026 00:29:53 GMT",
-        "first_seen": "2026-07-23T00:45:27Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500965,
-          38.269249
-        ]
-      },
-      "properties": {
-        "incident_id": "305019",
-        "route": "I-265",
-        "mm_start": 28.7,
-        "mm_end": 28.7,
-        "title": "I-265 North at MM 28.7 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Mon, 14 Sep 2026 21:37:36 GMT",
-        "first_seen": "2026-09-14T22:05:40Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500825,
-          38.270694
-        ]
-      },
-      "properties": {
-        "incident_id": "298708",
-        "route": "I-265",
-        "mm_start": 28.8,
-        "mm_end": 28.8,
-        "title": "I-265 North at MM 28.8 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_265_0287.",
-        "pubDate": "Sat, 25 Jul 2026 10:08:38 GMT",
-        "first_seen": "2026-07-25T10:16:49Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500685,
-          38.272138
-        ]
-      },
-      "properties": {
-        "incident_id": "295748",
-        "route": "I-265",
-        "mm_start": 28.9,
-        "mm_end": 28.9,
-        "title": "I-265 North at MM 28.9 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Wed, 01 Jul 2026 20:29:39 GMT",
-        "first_seen": "2026-07-01T20:42:19Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500685,
-          38.272138
-        ]
-      },
-      "properties": {
-        "incident_id": "308975",
-        "route": "I-265",
-        "mm_start": 28.9,
-        "mm_end": 28.9,
-        "title": "I-265 North at MM 28.9 Just Past Old Henry Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_265_0287.",
-        "pubDate": "Sat, 17 Oct 2026 07:49:58 GMT",
-        "first_seen": "2026-10-17T08:35:03Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500545,
-          38.273583
-        ]
-      },
-      "properties": {
-        "incident_id": "297831",
-        "route": "I-265",
-        "mm_start": 29.0,
-        "mm_end": 29.0,
-        "title": "I-265 North at MM 29.0 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287.",
-        "pubDate": "Sun, 19 Jul 2026 13:15:23 GMT",
-        "first_seen": "2026-07-19T13:51:23Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500545,
-          38.273583
-        ]
-      },
-      "properties": {
-        "incident_id": "301519",
-        "route": "I-265",
-        "mm_start": 29.0,
-        "mm_end": 29.0,
-        "title": "I-265 South at MM 29.0 Area of Old Henry Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Mon, 17 Aug 2026 17:32:00 GMT",
-        "first_seen": "2026-08-17T17:58:01Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500545,
-          38.273583
-        ]
-      },
-      "properties": {
-        "incident_id": "307048",
-        "route": "I-265",
-        "mm_start": 29.0,
-        "mm_end": 29.0,
-        "title": "I-265 South at MM 29.0 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287.",
-        "pubDate": "Wed, 30 Sep 2026 23:32:15 GMT",
-        "first_seen": "2026-10-01T00:44:33Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500545,
-          38.273583
-        ]
-      },
-      "properties": {
-        "incident_id": "314988",
-        "route": "I-265",
-        "mm_start": 29.0,
-        "mm_end": 29.0,
-        "title": "I-265 North at MM 29.0 Just Past Old Henry Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Fri, 11 Dec 2026 22:36:03 GMT",
-        "first_seen": "2026-12-12T02:44:11Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500405,
-          38.275027
-        ]
-      },
-      "properties": {
-        "incident_id": "303462",
-        "route": "I-265",
-        "mm_start": 29.1,
-        "mm_end": 29.1,
-        "title": "I-265 South at MM 29.1 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_265_0287.",
-        "pubDate": "Wed, 02 Sep 2026 09:27:33 GMT",
-        "first_seen": "2026-09-02T09:39:47Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500405,
-          38.275027
-        ]
-      },
-      "properties": {
-        "incident_id": "303668",
-        "route": "I-265",
-        "mm_start": 29.1,
-        "mm_end": 29.1,
-        "title": "I-265 South at MM 29.1 Area of Old Henry Rd in Jefferson County",
-        "description": "Freeway Maintenance : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Thu, 03 Sep 2026 12:53:47 GMT",
-        "first_seen": "2026-09-03T14:56:03Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500125,
-          38.277916
-        ]
-      },
-      "properties": {
-        "incident_id": "295534",
-        "route": "I-265",
-        "mm_start": 29.3,
-        "mm_end": 29.3,
-        "title": "I-265 North at MM 29.3 Area of Old Henry Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0268",
-        "pubDate": "Mon, 29 Jun 2026 23:05:30 GMT",
-        "first_seen": "2026-06-29T23:37:43Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.500125,
-          38.277916
-        ]
-      },
-      "properties": {
-        "incident_id": "296919",
-        "route": "I-265",
-        "mm_start": 29.3,
-        "mm_end": 29.3,
-        "title": "I-265 South at MM 29.3 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287.",
-        "pubDate": "Sat, 11 Jul 2026 17:28:28 GMT",
-        "first_seen": "2026-07-11T17:36:47Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.499967,
-          38.280806
-        ]
-      },
-      "properties": {
-        "incident_id": "306175",
-        "route": "I-265",
-        "mm_start": 29.5,
-        "mm_end": 29.5,
-        "title": "I-265 North at MM 29.5 Area of Old Henry Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1267",
-        "pubDate": "Wed, 23 Sep 2026 14:45:28 GMT",
-        "first_seen": "2026-09-23T17:03:44Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.499967,
-          38.280806
-        ]
-      },
-      "properties": {
-        "incident_id": "308273",
-        "route": "I-265",
-        "mm_start": 29.5,
-        "mm_end": 29.5,
-        "title": "I-265 South at MM 29.5 Area of Old Henry in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed CCTV_05_265_0287.",
-        "pubDate": "Sun, 11 Oct 2026 18:53:04 GMT",
-        "first_seen": "2026-10-11T19:24:33Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.499967,
-          38.280806
-        ]
-      },
-      "properties": {
-        "incident_id": "308275",
-        "route": "I-265",
-        "mm_start": 29.5,
-        "mm_end": 29.5,
-        "title": "I-265 South at MM 29.5 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287.",
-        "pubDate": "Sun, 11 Oct 2026 19:06:07 GMT",
-        "first_seen": "2026-10-11T19:24:33Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.501282,
-          38.283467
-        ]
-      },
-      "properties": {
-        "incident_id": "308177",
-        "route": "I-265",
-        "mm_start": 29.7,
-        "mm_end": 29.7,
-        "title": "I-265 North at MM 29.7 Area of Old Henry Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287.",
-        "pubDate": "Sat, 10 Oct 2026 12:00:16 GMT",
-        "first_seen": "2026-10-10T15:07:40Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.501282,
-          38.283467
-        ]
-      },
-      "properties": {
-        "incident_id": "309763",
-        "route": "I-265",
-        "mm_start": 29.7,
-        "mm_end": 29.7,
-        "title": "I-265 South at MM 29.7 Before Old Henry Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Fri, 23 Oct 2026 21:31:21 GMT",
-        "first_seen": "2026-10-23T21:41:46Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.502564,
-          38.284509
-        ]
-      },
-      "properties": {
-        "incident_id": "294634",
-        "route": "I-265",
-        "mm_start": 29.8,
-        "mm_end": 29.8,
-        "title": "I-265 South at MM 29.8 Approaching Old Henry Rd in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Mon, 22 Jun 2026 15:05:10 GMT",
-        "first_seen": "2026-06-22T16:19:51Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.505924,
-          38.285593
-        ]
-      },
-      "properties": {
-        "incident_id": "298847",
-        "route": "I-265",
-        "mm_start": 30.0,
-        "mm_end": 30.0,
-        "title": "I-265 South at MM 30.0 Area of LaGrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Mon, 27 Jul 2026 14:03:52 GMT",
-        "first_seen": "2026-07-27T14:40:44Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.505924,
-          38.285593
-        ]
-      },
-      "properties": {
-        "incident_id": "306334",
-        "route": "I-265",
-        "mm_start": 30.0,
-        "mm_end": 30.0,
-        "title": "I-265 North at MM 30.0 Before La Grange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0287",
-        "pubDate": "Thu, 24 Sep 2026 19:16:09 GMT",
-        "first_seen": "2026-09-24T20:42:22Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.51048,
-          38.286074
-        ]
-      },
-      "properties": {
-        "incident_id": "313152",
-        "route": "I-265",
-        "mm_start": 30.0,
-        "mm_end": 30.5,
-        "title": "I-265 North between MM 30.0 and 30.5 Area of La Grange Rd in Jefferson County",
-        "description": "Freeway Maintenance : The right lane is blocked, expect delays",
-        "pubDate": "Tue, 24 Nov 2026 15:31:01 GMT",
-        "first_seen": "2026-11-24T17:48:49Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.507744,
-          38.285788
-        ]
-      },
-      "properties": {
-        "incident_id": "294724",
-        "route": "I-265",
-        "mm_start": 30.1,
-        "mm_end": 30.1,
-        "title": "I-265 North at MM 30.1 Approaching La Grange Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Mon, 22 Jun 2026 23:05:15 GMT",
-        "first_seen": "2026-06-22T23:45:42Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.507744,
-          38.285788
-        ]
-      },
-      "properties": {
-        "incident_id": "306235",
-        "route": "I-265",
-        "mm_start": 30.1,
-        "mm_end": 30.1,
-        "title": "I-265 North at MM 30.1 Approaching La Grange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Wed, 23 Sep 2026 23:23:26 GMT",
-        "first_seen": "2026-09-24T01:25:58Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.507744,
-          38.285788
-        ]
-      },
-      "properties": {
-        "incident_id": "306468",
-        "route": "I-265",
-        "mm_start": 30.1,
-        "mm_end": 30.1,
-        "title": "I-265 North at MM 30.1 Area of La Grange Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Fri, 25 Sep 2026 17:39:34 GMT",
-        "first_seen": "2026-09-25T17:52:28Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.507744,
-          38.285788
-        ]
-      },
-      "properties": {
-        "incident_id": "308365",
-        "route": "I-265",
-        "mm_start": 30.1,
-        "mm_end": 30.1,
-        "title": "I-265 North at MM 30.1 At La Grange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Mon, 12 Oct 2026 18:59:39 GMT",
-        "first_seen": "2026-10-12T19:21:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.507744,
-          38.285788
-        ]
-      },
-      "properties": {
-        "incident_id": "312380",
-        "route": "I-265",
-        "mm_start": 30.1,
-        "mm_end": 30.1,
-        "title": "I-265 North at MM 30.1 Area of La Grange Rd in Jefferson County",
-        "description": "Freeway Maintenance : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Tue, 17 Nov 2026 09:11:53 GMT",
-        "first_seen": "2026-11-17T14:30:06Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.509568,
-          38.285978
-        ]
-      },
-      "properties": {
-        "incident_id": "311804",
-        "route": "I-265",
-        "mm_start": 30.2,
-        "mm_end": 30.2,
-        "title": "I-265 North at MM 30.2 At LaGrange Rd. in Jefferson County",
-        "description": "Freeway Maintenance : May be viewed on CCTV_05_265_0305.",
-        "pubDate": "Wed, 11 Nov 2026 14:14:31 GMT",
-        "first_seen": "2026-11-11T17:09:36Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.518688,
-          38.28692
-        ]
-      },
-      "properties": {
-        "incident_id": "310869",
-        "route": "I-265",
-        "mm_start": 30.4,
-        "mm_end": 31.0,
-        "title": "I-265 South between MM 31.0 and 30.4 Approaching La Grange Rd in Jefferson County",
-        "description": "Construction / Road Work : LOUISVILLE, Ky. (Oct. 30, 2026) \u2013 The Kentucky Transportation Cabinet (KYTC) advises motorists of daily alternating lane closures on Interstate 265 (Gene Snyder Freeway) beginning Tuesday, Nov. 3, in Louisville. The daily lane closures listed below are necessary for contract crews to perform bridge maintenance. Daily from 9 a.m. to 3 p.m. on Tuesday, Nov. 3, and Wednesday, Nov. 4: Alternating lane closures on I-265 South at mile point 30.4 (near KY 146 (La Grange Road)) Motorists should heed signage, use caution when traveling through the work zone and plan for travel delays.",
-        "pubDate": "Tue, 03 Nov 2026 14:00:00 GMT",
-        "first_seen": "2026-11-03T19:17:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.518688,
-          38.28692
-        ]
-      },
-      "properties": {
-        "incident_id": "311148",
-        "route": "I-265",
-        "mm_start": 30.4,
-        "mm_end": 31.0,
-        "title": "I-265 South between MM 31.0 and 30.4 Approaching La Grange Rd in Jefferson County",
-        "description": "Construction / Road Work : LOUISVILLE, Ky. (Oct. 30, 2026) \u2013 The Kentucky Transportation Cabinet (KYTC) advises motorists of daily alternating lane closures on Interstate 265 (Gene Snyder Freeway) beginning Tuesday, Nov. 3, in Louisville. The daily lane closures listed below are necessary for contract crews to perform bridge maintenance. Daily from 9 a.m. to 3 p.m. on Thursday, Nov. 5, and Friday, Nov. 6: Alternating lane closures on I-265 Southh at mile point 30.4 (near KY 146 (La Grange Road)) Motorists should heed signage, use caution when traveling through the work zone and plan for travel delays.",
-        "pubDate": "Thu, 05 Nov 2026 14:00:00 GMT",
-        "first_seen": "2026-11-05T16:41:02Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.513216,
-          38.286359
-        ]
-      },
-      "properties": {
-        "incident_id": "312535",
-        "route": "I-265",
-        "mm_start": 30.4,
-        "mm_end": 30.4,
-        "title": "I-265 North at MM 30.4 Area of La Grange Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Wed, 18 Nov 2026 12:31:12 GMT",
-        "first_seen": "2026-11-18T12:48:31Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.516869,
-          38.28673
-        ]
-      },
-      "properties": {
-        "incident_id": "295749",
-        "route": "I-265",
-        "mm_start": 30.6,
-        "mm_end": 30.6,
-        "title": "I-265 North at MM 30.6 Area of Lagrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Wed, 01 Jul 2026 20:33:09 GMT",
-        "first_seen": "2026-07-01T20:42:19Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.516869,
-          38.28673
-        ]
-      },
-      "properties": {
-        "incident_id": "298759",
-        "route": "I-265",
-        "mm_start": 30.6,
-        "mm_end": 30.6,
-        "title": "I-265 South at MM 30.6 Approaching Lagrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305.",
-        "pubDate": "Sat, 25 Jul 2026 21:38:22 GMT",
-        "first_seen": "2026-07-25T22:05:53Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.520506,
-          38.287109
-        ]
-      },
-      "properties": {
-        "incident_id": "296687",
-        "route": "I-265",
-        "mm_start": 30.8,
-        "mm_end": 30.8,
-        "title": "I-265 South at MM 30.8 Before LaGrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Thu, 09 Jul 2026 21:36:03 GMT",
-        "first_seen": "2026-07-09T22:12:43Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.524163,
-          38.287481
-        ]
-      },
-      "properties": {
-        "incident_id": "297001",
-        "route": "I-265",
-        "mm_start": 31.0,
-        "mm_end": 31.0,
-        "title": "I-265 South at MM 31.0 Area of Westport Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_265_0305.",
-        "pubDate": "Mon, 13 Jul 2026 00:12:49 GMT",
-        "first_seen": "2026-07-13T00:57:06Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.524163,
-          38.287481
-        ]
-      },
-      "properties": {
-        "incident_id": "298713",
-        "route": "I-265",
-        "mm_start": 31.0,
-        "mm_end": 31.0,
-        "title": "I-265 North at MM 31.0 Just Past Lagrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305.",
-        "pubDate": "Sat, 25 Jul 2026 11:07:05 GMT",
-        "first_seen": "2026-07-25T11:30:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.524163,
-          38.287481
-        ]
-      },
-      "properties": {
-        "incident_id": "300961",
-        "route": "I-265",
-        "mm_start": 31.0,
-        "mm_end": 31.0,
-        "title": "I-265 North at MM 31.0 Just Past Lagrange Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Wed, 12 Aug 2026 21:53:19 GMT",
-        "first_seen": "2026-08-12T22:03:32Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.525987,
-          38.287667
-        ]
-      },
-      "properties": {
-        "incident_id": "305970",
-        "route": "I-265",
-        "mm_start": 31.1,
-        "mm_end": 31.1,
-        "title": "I-265 North at MM 31.1 Just Past La Grange Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Mon, 21 Sep 2026 22:08:20 GMT",
-        "first_seen": "2026-09-21T22:35:25Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.527805,
-          38.287853
-        ]
-      },
-      "properties": {
-        "incident_id": "296331",
-        "route": "I-265",
-        "mm_start": 31.2,
-        "mm_end": 31.2,
-        "title": "I-265 North at MM 31.2 Area of LaGrange Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Tue, 07 Jul 2026 13:07:18 GMT",
-        "first_seen": "2026-07-07T13:29:37Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.529626,
-          38.288042
-        ]
-      },
-      "properties": {
-        "incident_id": "296907",
-        "route": "I-265",
-        "mm_start": 31.3,
-        "mm_end": 31.3,
-        "title": "I-265 South at MM 31.3 Approaching LaGrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305.",
-        "pubDate": "Sat, 11 Jul 2026 14:03:22 GMT",
-        "first_seen": "2026-07-11T14:14:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.531442,
-          38.288275
-        ]
-      },
-      "properties": {
-        "incident_id": "297958",
-        "route": "I-265",
-        "mm_start": 31.4,
-        "mm_end": 31.4,
-        "title": "I-265 North at MM 31.4 Area of La Grange Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Mon, 20 Jul 2026 17:35:10 GMT",
-        "first_seen": "2026-07-20T17:47:17Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.533208,
-          38.288696
-        ]
-      },
-      "properties": {
-        "incident_id": "299634",
-        "route": "I-265",
-        "mm_start": 31.5,
-        "mm_end": 31.5,
-        "title": "I-265 South at MM 31.5 Approaching Lagrange Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0305.",
-        "pubDate": "Sun, 02 Aug 2026 12:39:54 GMT",
-        "first_seen": "2026-08-02T13:11:33Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.533208,
-          38.288696
-        ]
-      },
-      "properties": {
-        "incident_id": "305122",
-        "route": "I-265",
-        "mm_start": 31.5,
-        "mm_end": 31.5,
-        "title": "I-265 South at MM 31.5 Just Past Westport Rd. in Jefferson County",
-        "description": "Freeway Maintenance : May be viewed on CCTV_05_265_0305",
-        "pubDate": "Tue, 15 Sep 2026 19:47:03 GMT",
-        "first_seen": "2026-09-15T22:15:02Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.536416,
-          38.290087
-        ]
-      },
-      "properties": {
-        "incident_id": "297936",
-        "route": "I-265",
-        "mm_start": 31.7,
-        "mm_end": 31.7,
-        "title": "I-265 North at MM 31.7 Approaching Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Mon, 20 Jul 2026 15:12:55 GMT",
-        "first_seen": "2026-07-20T15:17:20Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.536416,
-          38.290087
-        ]
-      },
-      "properties": {
-        "incident_id": "309025",
-        "route": "I-265",
-        "mm_start": 31.7,
-        "mm_end": 31.7,
-        "title": "I-265 South at MM 31.7 Approaching Westport Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on camera CCTV_05_265_0340.",
-        "pubDate": "Sun, 18 Oct 2026 00:11:50 GMT",
-        "first_seen": "2026-10-18T00:50:25Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "294562",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Approaching Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sun, 21 Jun 2026 18:10:08 GMT",
-        "first_seen": "2026-06-21T18:52:57Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "299699",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Mon, 03 Aug 2026 12:33:28 GMT",
-        "first_seen": "2026-08-03T13:19:24Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "300837",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Area of Chamberlain Lane in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Tue, 11 Aug 2026 22:02:52 GMT",
-        "first_seen": "2026-08-11T22:48:54Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "300989",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Area of Westport Road in Jefferson County",
-        "description": "Crash : May be viewed on camera CCTV_05_265_0325.",
-        "pubDate": "Thu, 13 Aug 2026 09:43:12 GMT",
-        "first_seen": "2026-08-13T10:37:01Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "301794",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Wed, 19 Aug 2026 15:58:11 GMT",
-        "first_seen": "2026-08-19T16:35:24Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "306013",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Approaching Westport Rd in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Tue, 22 Sep 2026 11:43:34 GMT",
-        "first_seen": "2026-09-22T11:58:16Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.540726,
-          38.292802
-        ]
-      },
-      "properties": {
-        "incident_id": "306632",
-        "route": "I-265",
-        "mm_start": 32.0,
-        "mm_end": 32.0,
-        "title": "I-265 North at MM 32.0 Approaching Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sun, 27 Sep 2026 11:02:13 GMT",
-        "first_seen": "2026-09-27T13:04:35Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.542162,
-          38.293709
-        ]
-      },
-      "properties": {
-        "incident_id": "295164",
-        "route": "I-265",
-        "mm_start": 32.1,
-        "mm_end": 32.1,
-        "title": "I-265 North at MM 32.1 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Fri, 26 Jun 2026 00:03:06 GMT",
-        "first_seen": "2026-06-26T00:10:45Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.543598,
-          38.294615
-        ]
-      },
-      "properties": {
-        "incident_id": "294430",
-        "route": "I-265",
-        "mm_start": 32.2,
-        "mm_end": 32.2,
-        "title": "I-265 South at MM 32.2 At Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTvV_05_265_0325.",
-        "pubDate": "Fri, 19 Jun 2026 13:26:14 GMT",
-        "first_seen": "2026-06-19T14:11:47Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.543598,
-          38.294615
-        ]
-      },
-      "properties": {
-        "incident_id": "295395",
-        "route": "I-265",
-        "mm_start": 32.2,
-        "mm_end": 32.2,
-        "title": "I-265 South at MM 32.2 Area of Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sun, 28 Jun 2026 17:01:00 GMT",
-        "first_seen": "2026-06-28T17:30:45Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.543598,
-          38.294615
-        ]
-      },
-      "properties": {
-        "incident_id": "307264",
-        "route": "I-265",
-        "mm_start": 32.2,
-        "mm_end": 32.2,
-        "title": "I-265 South at MM 32.2 Area of Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Fri, 02 Oct 2026 19:03:49 GMT",
-        "first_seen": "2026-10-02T20:08:36Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.545034,
-          38.295521
-        ]
-      },
-      "properties": {
-        "incident_id": "312586",
-        "route": "I-265",
-        "mm_start": 32.3,
-        "mm_end": 32.3,
-        "title": "I-265 South at MM 32.3 Just Past Westport Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Wed, 18 Nov 2026 21:06:27 GMT",
-        "first_seen": "2026-11-18T21:12:47Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.54647,
-          38.296428
-        ]
-      },
-      "properties": {
-        "incident_id": "307837",
-        "route": "I-265",
-        "mm_start": 32.4,
-        "mm_end": 32.4,
-        "title": "I-265 North at MM 32.4 Approaching Westport Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Wed, 07 Oct 2026 20:46:19 GMT",
-        "first_seen": "2026-10-08T00:13:56Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.54647,
-          38.296428
-        ]
-      },
-      "properties": {
-        "incident_id": "312888",
-        "route": "I-265",
-        "mm_start": 32.4,
-        "mm_end": 32.4,
-        "title": "I-265 North at MM 32.4 Area of Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sat, 21 Nov 2026 14:34:58 GMT",
-        "first_seen": "2026-11-21T19:49:55Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.547905,
-          38.297334
-        ]
-      },
-      "properties": {
-        "incident_id": "298234",
-        "route": "I-265",
-        "mm_start": 32.5,
-        "mm_end": 32.5,
-        "title": "I-265 North at MM 32.5 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Wed, 22 Jul 2026 09:04:09 GMT",
-        "first_seen": "2026-07-22T09:10:07Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.547905,
-          38.297334
-        ]
-      },
-      "properties": {
-        "incident_id": "299082",
-        "route": "I-265",
-        "mm_start": 32.5,
-        "mm_end": 32.5,
-        "title": "I-265 North at MM 32.5 Area of Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Tue, 28 Jul 2026 21:56:27 GMT",
-        "first_seen": "2026-07-28T22:10:19Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.547905,
-          38.297334
-        ]
-      },
-      "properties": {
-        "incident_id": "302092",
-        "route": "I-265",
-        "mm_start": 32.5,
-        "mm_end": 32.5,
-        "title": "I-265 South at MM 32.5 Area of Westport Rd in Jefferson County",
-        "description": "Vehicle Fire : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Fri, 21 Aug 2026 17:07:55 GMT",
-        "first_seen": "2026-08-21T17:32:30Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.549338,
-          38.29824
-        ]
-      },
-      "properties": {
-        "incident_id": "295870",
-        "route": "I-265",
-        "mm_start": 32.6,
-        "mm_end": 32.6,
-        "title": "I-265 North at MM 32.6 Area of Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Thu, 02 Jul 2026 18:41:52 GMT",
-        "first_seen": "2026-07-02T19:12:41Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.550771,
-          38.299145
-        ]
-      },
-      "properties": {
-        "incident_id": "294957",
-        "route": "I-265",
-        "mm_start": 32.7,
-        "mm_end": 32.7,
-        "title": "I-265 North at MM 32.7 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Wed, 24 Jun 2026 19:21:56 GMT",
-        "first_seen": "2026-06-24T19:38:22Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.550771,
-          38.299145
-        ]
-      },
-      "properties": {
-        "incident_id": "301069",
-        "route": "I-265",
-        "mm_start": 32.7,
-        "mm_end": 32.7,
-        "title": "I-265 North at MM 32.7 At Westport Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Thu, 13 Aug 2026 19:25:39 GMT",
-        "first_seen": "2026-08-13T19:45:23Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.552203,
-          38.300051
-        ]
-      },
-      "properties": {
-        "incident_id": "296920",
-        "route": "I-265",
-        "mm_start": 32.8,
-        "mm_end": 32.8,
-        "title": "I-265 South at MM 32.8 Area of Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sat, 11 Jul 2026 17:37:09 GMT",
-        "first_seen": "2026-07-11T18:05:10Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.552203,
-          38.300051
-        ]
-      },
-      "properties": {
-        "incident_id": "312839",
-        "route": "I-265",
-        "mm_start": 32.8,
-        "mm_end": 32.8,
-        "title": "I-265 South at MM 32.8 Approaching Westport Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Fri, 20 Nov 2026 22:54:10 GMT",
-        "first_seen": "2026-11-20T23:24:00Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.553632,
-          38.300967
-        ]
-      },
-      "properties": {
-        "incident_id": "308142",
-        "route": "I-265",
-        "mm_start": 32.9,
-        "mm_end": 32.9,
-        "title": "I-265 South at MM 32.9 At Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Fri, 09 Oct 2026 22:52:18 GMT",
-        "first_seen": "2026-10-09T23:06:15Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.555066,
-          38.301871
-        ]
-      },
-      "properties": {
-        "incident_id": "313598",
-        "route": "I-265",
-        "mm_start": 33.0,
-        "mm_end": 33.0,
-        "title": "I-265 North at MM 33.0 Area of Westport Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sun, 29 Nov 2026 17:41:19 GMT",
-        "first_seen": "2026-11-29T19:03:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.556528,
-          38.302751
-        ]
-      },
-      "properties": {
-        "incident_id": "297947",
-        "route": "I-265",
-        "mm_start": 33.1,
-        "mm_end": 33.1,
-        "title": "I-265 North at MM 33.1 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Mon, 20 Jul 2026 16:37:30 GMT",
-        "first_seen": "2026-07-20T16:46:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.556528,
-          38.302751
-        ]
-      },
-      "properties": {
-        "incident_id": "307179",
-        "route": "I-265",
-        "mm_start": 33.1,
-        "mm_end": 33.1,
-        "title": "I-265 North at MM 33.1 Just Past Westport Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Thu, 01 Oct 2026 23:02:05 GMT",
-        "first_seen": "2026-10-01T23:21:41Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.558073,
-          38.303525
-        ]
-      },
-      "properties": {
-        "incident_id": "301021",
-        "route": "I-265",
-        "mm_start": 33.2,
-        "mm_end": 33.2,
-        "title": "I-265 North at MM 33.2 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Thu, 13 Aug 2026 13:57:46 GMT",
-        "first_seen": "2026-08-13T14:08:09Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.558073,
-          38.303525
-        ]
-      },
-      "properties": {
-        "incident_id": "309124",
-        "route": "I-265",
-        "mm_start": 33.2,
-        "mm_end": 33.2,
-        "title": "I-265 South at MM 33.2 Area of Westport Rd in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Mon, 19 Oct 2026 13:27:41 GMT",
-        "first_seen": "2026-10-19T14:59:32Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.558073,
-          38.303525
-        ]
-      },
-      "properties": {
-        "incident_id": "312412",
-        "route": "I-265",
-        "mm_start": 33.2,
-        "mm_end": 33.2,
-        "title": "I-265 South at MM 33.2 Just Past Brownsboro Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Tue, 17 Nov 2026 13:19:30 GMT",
-        "first_seen": "2026-11-17T14:30:06Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.559712,
-          38.30419
-        ]
-      },
-      "properties": {
-        "incident_id": "301175",
-        "route": "I-265",
-        "mm_start": 33.3,
-        "mm_end": 33.3,
-        "title": "I-265 South at MM 33.3 Area of Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Fri, 14 Aug 2026 11:50:32 GMT",
-        "first_seen": "2026-08-14T11:58:01Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.559712,
-          38.30419
-        ]
-      },
-      "properties": {
-        "incident_id": "310281",
-        "route": "I-265",
-        "mm_start": 33.3,
-        "mm_end": 33.3,
-        "title": "I-265 North at MM 33.3 Just Past Westport Rd. in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Wed, 28 Oct 2026 22:24:15 GMT",
-        "first_seen": "2026-10-28T23:56:08Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.567234,
-          38.306882
-        ]
-      },
-      "properties": {
-        "incident_id": "298124",
-        "route": "I-265",
-        "mm_start": 33.5,
-        "mm_end": 34.0,
-        "title": "I-265 North between MM 33.5 and 34.0 Between Westport Road and Brownsboro Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Tue, 21 Jul 2026 16:52:13 GMT",
-        "first_seen": "2026-07-21T17:33:40Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.563072,
-          38.30535
-        ]
-      },
-      "properties": {
-        "incident_id": "301347",
-        "route": "I-265",
-        "mm_start": 33.5,
-        "mm_end": 33.5,
-        "title": "I-265 South at MM 33.5 Approaching Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325.",
-        "pubDate": "Sat, 15 Aug 2026 16:13:33 GMT",
-        "first_seen": "2026-08-15T16:34:06Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.563072,
-          38.30535
-        ]
-      },
-      "properties": {
-        "incident_id": "307460",
-        "route": "I-265",
-        "mm_start": 33.5,
-        "mm_end": 33.5,
-        "title": "I-265 South at MM 33.5 Approaching Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340.",
-        "pubDate": "Sun, 04 Oct 2026 22:06:16 GMT",
-        "first_seen": "2026-10-04T22:59:45Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.563072,
-          38.30535
-        ]
-      },
-      "properties": {
-        "incident_id": "309274",
-        "route": "I-265",
-        "mm_start": 33.5,
-        "mm_end": 33.5,
-        "title": "I-265 South at MM 33.5 Area of Brownsboro Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Tue, 20 Oct 2026 13:28:01 GMT",
-        "first_seen": "2026-10-20T14:30:10Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.563072,
-          38.30535
-        ]
-      },
-      "properties": {
-        "incident_id": "314822",
-        "route": "I-265",
-        "mm_start": 33.5,
-        "mm_end": 33.5,
-        "title": "I-265 North at MM 33.5 Just Past Westport Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0325",
-        "pubDate": "Thu, 10 Dec 2026 17:41:24 GMT",
-        "first_seen": "2026-12-10T18:17:50Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.564753,
-          38.305941
-        ]
-      },
-      "properties": {
-        "incident_id": "309063",
-        "route": "I-265",
-        "mm_start": 33.6,
-        "mm_end": 33.6,
-        "title": "I-265 West at MM 33.6 Approaching Westport Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340.",
-        "pubDate": "Sun, 18 Oct 2026 18:17:56 GMT",
-        "first_seen": "2026-10-18T19:26:09Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.566423,
-          38.306545
-        ]
-      },
-      "properties": {
-        "incident_id": "308985",
-        "route": "I-265",
-        "mm_start": 33.7,
-        "mm_end": 33.7,
-        "title": "I-265 North at MM 33.7 Area of Brownsboro Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340.",
-        "pubDate": "Sat, 17 Oct 2026 11:18:54 GMT",
-        "first_seen": "2026-10-17T12:26:16Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.566423,
-          38.306545
-        ]
-      },
-      "properties": {
-        "incident_id": "311397",
-        "route": "I-265",
-        "mm_start": 33.7,
-        "mm_end": 33.7,
-        "title": "I-265 East at MM 33.7 Area of Brownsboro Road in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340.",
-        "pubDate": "Sat, 07 Nov 2026 17:34:35 GMT",
-        "first_seen": "2026-11-07T19:38:00Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.568031,
-          38.30725
-        ]
-      },
-      "properties": {
-        "incident_id": "311504",
-        "route": "I-265",
-        "mm_start": 33.8,
-        "mm_end": 33.8,
-        "title": "I-265 North at MM 33.8 Area of Brownsboro Rd in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Mon, 09 Nov 2026 12:23:26 GMT",
-        "first_seen": "2026-11-09T16:52:33Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.568031,
-          38.30725
-        ]
-      },
-      "properties": {
-        "incident_id": "312819",
-        "route": "I-265",
-        "mm_start": 33.8,
-        "mm_end": 33.8,
-        "title": "I-265 North at MM 33.8 Approaching Brownsboro Rd. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Fri, 20 Nov 2026 20:28:15 GMT",
-        "first_seen": "2026-11-20T23:24:00Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.569552,
-          38.308065
-        ]
-      },
-      "properties": {
-        "incident_id": "295364",
-        "route": "I-265",
-        "mm_start": 33.9,
-        "mm_end": 33.9,
-        "title": "I-265 South at MM 33.9 Area of Browsboro Rd. in Jefferson County",
-        "description": "Crash : METROSAFE REPORTS.",
-        "pubDate": "Sun, 28 Jun 2026 00:59:04 GMT",
-        "first_seen": "2026-06-28T01:23:32Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.569552,
-          38.308065
-        ]
-      },
-      "properties": {
-        "incident_id": "312966",
-        "route": "I-265",
-        "mm_start": 33.9,
-        "mm_end": 33.9,
-        "title": "I-265 North at MM 33.9 Area of Brownsboro Road in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0340.",
-        "pubDate": "Sun, 22 Nov 2026 20:22:48 GMT",
-        "first_seen": "2026-11-22T21:04:42Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.57105,
-          38.30891
-        ]
-      },
-      "properties": {
-        "incident_id": "301354",
-        "route": "I-265",
-        "mm_start": 34.0,
-        "mm_end": 34.0,
-        "title": "I-265 North at MM 34.0 Area of Brownsboro Road in Jefferson County",
-        "description": "Crash : Crash reported in this area.",
-        "pubDate": "Sat, 15 Aug 2026 17:54:13 GMT",
-        "first_seen": "2026-08-15T18:40:30Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.572541,
-          38.309755
-        ]
-      },
-      "properties": {
-        "incident_id": "310985",
-        "route": "I-265",
-        "mm_start": 34.1,
-        "mm_end": 34.1,
-        "title": "I-265 North at MM 34.1 Area of Brownsboro Rd in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Wed, 04 Nov 2026 13:43:37 GMT",
-        "first_seen": "2026-11-04T14:48:47Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.575524,
-          38.311442
-        ]
-      },
-      "properties": {
-        "incident_id": "295892",
-        "route": "I-265",
-        "mm_start": 34.3,
-        "mm_end": 34.3,
-        "title": "I-265 North at MM 34.3 Approaching I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Thu, 02 Jul 2026 20:33:33 GMT",
-        "first_seen": "2026-07-02T21:10:28Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.575524,
-          38.311442
-        ]
-      },
-      "properties": {
-        "incident_id": "296476",
-        "route": "I-265",
-        "mm_start": 34.3,
-        "mm_end": 34.3,
-        "title": "I-265 North at MM 34.3 Approaching I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349.",
-        "pubDate": "Wed, 08 Jul 2026 14:28:59 GMT",
-        "first_seen": "2026-07-08T14:36:32Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.575524,
-          38.311442
-        ]
-      },
-      "properties": {
-        "incident_id": "299641",
-        "route": "I-265",
-        "mm_start": 34.3,
-        "mm_end": 34.3,
-        "title": "I-265 North at MM 34.3 Area of I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349.",
-        "pubDate": "Sun, 02 Aug 2026 15:38:14 GMT",
-        "first_seen": "2026-08-02T16:08:39Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.57701,
-          38.312287
-        ]
-      },
-      "properties": {
-        "incident_id": "295103",
-        "route": "I-265",
-        "mm_start": 34.4,
-        "mm_end": 34.4,
-        "title": "I-265 North at MM 34.4 Area of I-71 in Jefferson County",
-        "description": "Freeway Maintenance : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Thu, 25 Jun 2026 19:02:13 GMT",
-        "first_seen": "2026-06-25T19:14:51Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.578499,
-          38.313137
-        ]
-      },
-      "properties": {
-        "incident_id": "297253",
-        "route": "I-265",
-        "mm_start": 34.5,
-        "mm_end": 34.5,
-        "title": "I-265 North at MM 34.5 Approaching I-71 in Jefferson County",
-        "description": "Vehicle Fire : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Tue, 14 Jul 2026 21:00:18 GMT",
-        "first_seen": "2026-07-14T21:08:28Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.578499,
-          38.313137
-        ]
-      },
-      "properties": {
-        "incident_id": "301822",
-        "route": "I-265",
-        "mm_start": 34.5,
-        "mm_end": 34.5,
-        "title": "I-265 North at MM 34.5 Approaching I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Wed, 19 Aug 2026 19:13:27 GMT",
-        "first_seen": "2026-08-19T19:29:14Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.578499,
-          38.313137
-        ]
-      },
-      "properties": {
-        "incident_id": "304624",
-        "route": "I-265",
-        "mm_start": 34.5,
-        "mm_end": 34.5,
-        "title": "I-265 South at MM 34.5 Area of I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Thu, 10 Sep 2026 23:27:13 GMT",
-        "first_seen": "2026-09-11T00:24:09Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.578499,
-          38.313137
-        ]
-      },
-      "properties": {
-        "incident_id": "309554",
-        "route": "I-265",
-        "mm_start": 34.5,
-        "mm_end": 34.5,
-        "title": "I-265 North at MM 34.5 Area of I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Thu, 22 Oct 2026 11:28:06 GMT",
-        "first_seen": "2026-10-22T12:17:23Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.579988,
-          38.313988
-        ]
-      },
-      "properties": {
-        "incident_id": "302059",
-        "route": "I-265",
-        "mm_start": 34.6,
-        "mm_end": 34.6,
-        "title": "I-265 South at MM 34.6 Just Past I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Fri, 21 Aug 2026 10:40:48 GMT",
-        "first_seen": "2026-08-21T10:50:29Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.579988,
-          38.313988
-        ]
-      },
-      "properties": {
-        "incident_id": "302459",
-        "route": "I-265",
-        "mm_start": 34.6,
-        "mm_end": 34.6,
-        "title": "I-265 North at MM 34.6 Area of I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Tue, 25 Aug 2026 11:36:15 GMT",
-        "first_seen": "2026-08-25T12:03:56Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.579988,
-          38.313988
-        ]
-      },
-      "properties": {
-        "incident_id": "305917",
-        "route": "I-265",
-        "mm_start": 34.6,
-        "mm_end": 34.6,
-        "title": "I-265 South at MM 34.6 Area of I-71 in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0340",
-        "pubDate": "Mon, 21 Sep 2026 17:58:41 GMT",
-        "first_seen": "2026-09-21T19:09:44Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.579988,
-          38.313988
-        ]
-      },
-      "properties": {
-        "incident_id": "309352",
-        "route": "I-265",
-        "mm_start": 34.6,
-        "mm_end": 34.6,
-        "title": "I-265 North at MM 34.6 Approaching I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Tue, 20 Oct 2026 21:09:20 GMT",
-        "first_seen": "2026-10-20T22:10:10Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.581496,
-          38.314811
-        ]
-      },
-      "properties": {
-        "incident_id": "294306",
-        "route": "I-265",
-        "mm_start": 34.7,
-        "mm_end": 34.7,
-        "title": "I-265 South at MM 34.7 At I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Thu, 18 Jun 2026 15:28:59 GMT",
-        "first_seen": "2026-06-18T16:29:27Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.581496,
-          38.314811
-        ]
-      },
-      "properties": {
-        "incident_id": "308227",
-        "route": "I-265",
-        "mm_start": 34.7,
-        "mm_end": 34.7,
-        "title": "I-265 South at MM 34.7 Over I-71 in Jefferson County",
-        "description": "Crash : May be viewed on camera CCTV_05_841_0349.",
-        "pubDate": "Sun, 11 Oct 2026 01:00:10 GMT",
-        "first_seen": "2026-10-11T01:42:11Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.581496,
-          38.314811
-        ]
-      },
-      "properties": {
-        "incident_id": "314608",
-        "route": "I-265",
-        "mm_start": 34.7,
-        "mm_end": 34.7,
-        "title": "I-265 North at MM 34.7 At I-71 in Jefferson County",
-        "description": "Crash : May be viewed on CCTV_05_841_0349",
-        "pubDate": "Tue, 08 Dec 2026 20:51:59 GMT",
-        "first_seen": "2026-12-09T00:43:16Z"
       }
     },
     {
