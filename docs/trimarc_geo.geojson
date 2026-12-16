@@ -30766,6 +30766,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.501741,
+          38.261302
+        ]
+      },
+      "properties": {
+        "incident_id": "315481",
+        "route": "I-265",
+        "mm_start": 17.9,
+        "mm_end": 17.9,
+        "title": "I-265 West at MM 17.9 Approaching Bardstown Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0173",
+        "pubDate": "Wed, 16 Dec 2026 11:46:19 GMT",
+        "first_seen": "2026-12-16T14:54:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.501599,
           38.262747
         ]
