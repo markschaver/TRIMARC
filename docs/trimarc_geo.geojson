@@ -48166,6 +48166,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.547463,
+          38.223651
+        ]
+      },
+      "properties": {
+        "incident_id": "315765",
+        "route": "I-64",
+        "mm_start": 16.6,
+        "mm_end": 16.6,
+        "title": "I-64 West at MM 16.6 Just Past Blankenbaker Parkway in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0171",
+        "pubDate": "Fri, 18 Dec 2026 12:12:32 GMT",
+        "first_seen": "2026-12-18T16:39:06Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.5456,
           38.223743
         ]
