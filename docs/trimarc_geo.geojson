@@ -12826,6 +12826,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.699695,
+          38.199842
+        ]
+      },
+      "properties": {
+        "incident_id": "315898",
+        "route": "I-264",
+        "mm_start": 13.9,
+        "mm_end": 13.9,
+        "title": "I-264 West at MM 13.9 Approaching Poplar Level Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0145.",
+        "pubDate": "Sat, 19 Dec 2026 12:00:57 GMT",
+        "first_seen": "2026-12-19T15:47:19Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.697945,
           38.200283
         ]
@@ -51279,6 +51299,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0189.",
         "pubDate": "Sat, 21 Nov 2026 12:15:41 GMT",
         "first_seen": "2026-11-21T12:43:28Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.505123,
+          38.222624
+        ]
+      },
+      "properties": {
+        "incident_id": "315903",
+        "route": "I-64",
+        "mm_start": 18.9,
+        "mm_end": 18.9,
+        "title": "I-64 East at MM 18.9 Area of I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0256.",
+        "pubDate": "Sat, 19 Dec 2026 13:31:57 GMT",
+        "first_seen": "2026-12-19T15:47:19Z"
       }
     },
     {
