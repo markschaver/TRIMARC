@@ -4486,6 +4486,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.829763,
+          38.188591
+        ]
+      },
+      "properties": {
+        "incident_id": "315915",
+        "route": "I-264",
+        "mm_start": 6.5,
+        "mm_end": 6.5,
+        "title": "I-264 West at MM 6.5 Approaching Crums Lane in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0065.",
+        "pubDate": "Sat, 19 Dec 2026 17:57:29 GMT",
+        "first_seen": "2026-12-19T19:37:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.828669,
           38.187435
         ]
@@ -54226,6 +54246,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.473979,
+          38.221601
+        ]
+      },
+      "properties": {
+        "incident_id": "315920",
+        "route": "I-64",
+        "mm_start": 20.6,
+        "mm_end": 20.6,
+        "title": "I-64 East at MM 20.6 Just Past I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0195.",
+        "pubDate": "Sat, 19 Dec 2026 18:47:23 GMT",
+        "first_seen": "2026-12-19T19:37:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.471236,
           38.221512
         ]
@@ -71146,6 +71186,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.746635,
+          38.206614
+        ]
+      },
+      "properties": {
+        "incident_id": "315918",
+        "route": "I-65",
+        "mm_start": 132.3,
+        "mm_end": 132.3,
+        "title": "I-65 North at MM 132.3 Area of Crittenden Drive in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_65_1327.",
+        "pubDate": "Sat, 19 Dec 2026 18:35:31 GMT",
+        "first_seen": "2026-12-19T19:37:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.74847,
           38.206747
         ]
@@ -71539,6 +71599,26 @@
         "description": "Disabled Vehicle-Occupied : may be viewed on CCTV_05_65_1330",
         "pubDate": "Thu, 17 Dec 2026 22:27:09 GMT",
         "first_seen": "2026-12-17T23:49:26Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.75129,
+          38.23504
+        ]
+      },
+      "properties": {
+        "incident_id": "315910",
+        "route": "I-65",
+        "mm_start": 133.0,
+        "mm_end": 136.0,
+        "title": "I-65 North between MM 133.0 and 136.0 Between Eastern Pkwy & Woodbine St in Jefferson County",
+        "description": "Construction / Road Work : Ramp and lane restrictions are scheduled this Saturday, Dec. 19 as progress continues on the I-65 Central Corridor. Saturday, Dec. 19 | 6 a.m. to 5 p.m. (Rain Date of Sunday, Dec. 20) Northbound I-65 reduced to one lane between Eastern Parkway and Woodbine Street Floyd street rolling slowdowns in both directions between Broadway and Jefferson Street Signed detour and flaggers to direct local traffic Crews are completing striping work and updating pavement markings. Drivers should slow down, avoid distractions, and watch for crews working in the area.",
+        "pubDate": "Sat, 19 Dec 2026 15:45:55 GMT",
+        "first_seen": "2026-12-19T19:37:30Z"
       }
     },
     {
