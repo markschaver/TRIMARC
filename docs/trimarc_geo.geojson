@@ -24146,6 +24146,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.623734,
+          38.264011
+        ]
+      },
+      "properties": {
+        "incident_id": "315838",
+        "route": "I-264",
+        "mm_start": 20.8,
+        "mm_end": 20.8,
+        "title": "I-264 East at MM 20.8 Area of Westport Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0208",
+        "pubDate": "Fri, 18 Dec 2026 21:11:29 GMT",
+        "first_seen": "2026-12-19T00:11:00Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.62481,
           38.266784
         ]
@@ -25006,6 +25026,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.639847,
+          38.283171
+        ]
+      },
+      "properties": {
+        "incident_id": "315862",
+        "route": "I-264",
+        "mm_start": 22.4,
+        "mm_end": 22.4,
+        "title": "I-264 West at MM 22.4 Area of Brownsboro Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0221",
+        "pubDate": "Fri, 18 Dec 2026 23:20:43 GMT",
+        "first_seen": "2026-12-19T00:11:00Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.641063,
           38.284259
         ]
@@ -25199,6 +25239,26 @@
         "description": "Crash : Metrosafe advises of a crash in the area",
         "pubDate": "Mon, 10 Aug 2026 17:17:35 GMT",
         "first_seen": "2026-08-10T18:04:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.600391,
+          38.132457
+        ]
+      },
+      "properties": {
+        "incident_id": "315865",
+        "route": "I-265",
+        "mm_start": 5.9,
+        "mm_end": 5.9,
+        "title": "I-265 South at MM 5.9 Area of New Cut Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_841_0060",
+        "pubDate": "Fri, 18 Dec 2026 23:53:16 GMT",
+        "first_seen": "2026-12-19T00:11:00Z"
       }
     },
     {
@@ -31899,6 +31959,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0231.",
         "pubDate": "Sat, 05 Sep 2026 11:47:52 GMT",
         "first_seen": "2026-09-05T12:48:15Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.563912,
+          38.305645
+        ]
+      },
+      "properties": {
+        "incident_id": "315858",
+        "route": "I-265",
+        "mm_start": 23.3,
+        "mm_end": 23.3,
+        "title": "I-265 North at MM 23.3 Area of Taylorsville rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed oon CCTV_05_05_265_0231",
+        "pubDate": "Fri, 18 Dec 2026 23:05:56 GMT",
+        "first_seen": "2026-12-19T00:11:00Z"
       }
     },
     {
