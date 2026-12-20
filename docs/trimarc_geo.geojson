@@ -506,6 +506,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.808136,
+          38.268336
+        ]
+      },
+      "properties": {
+        "incident_id": "315965",
+        "route": "I-264",
+        "mm_start": 0.6,
+        "mm_end": 0.6,
+        "title": "I-264 East at MM 0.6 Just Past Bank Street in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0007.",
+        "pubDate": "Sun, 20 Dec 2026 17:34:42 GMT",
+        "first_seen": "2026-12-20T17:47:52Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.807533,
           38.266974
         ]
@@ -1299,6 +1319,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTv_05_264_0016.",
         "pubDate": "Sun, 12 Jul 2026 19:46:41 GMT",
         "first_seen": "2026-07-12T20:08:49Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.805929,
+          38.254418
+        ]
+      },
+      "properties": {
+        "incident_id": "315957",
+        "route": "I-264",
+        "mm_start": 1.6,
+        "mm_end": 1.6,
+        "title": "I-264 East at MM 1.6 Area of River Park Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0016.",
+        "pubDate": "Sun, 20 Dec 2026 15:32:17 GMT",
+        "first_seen": "2026-12-20T17:47:52Z"
       }
     },
     {
@@ -36166,6 +36206,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.808611,
+          38.276277
+        ]
+      },
+      "properties": {
+        "incident_id": "315966",
+        "route": "I-64",
+        "mm_start": 1.0,
+        "mm_end": 1.0,
+        "title": "I-64 West at MM 1.0 Approaching Sherman Minton Bridge in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0012.",
+        "pubDate": "Sun, 20 Dec 2026 17:39:58 GMT",
+        "first_seen": "2026-12-20T17:47:52Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.806987,
           38.276908
         ]
@@ -42759,6 +42819,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0088",
         "pubDate": "Thu, 03 Dec 2026 13:11:48 GMT",
         "first_seen": "2026-12-03T13:28:52Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.685687,
+          38.24209
+        ]
+      },
+      "properties": {
+        "incident_id": "315956",
+        "route": "I-64",
+        "mm_start": 8.8,
+        "mm_end": 8.8,
+        "title": "I-64 East-West at MM 8.8 Area of Cochran Hill Tunnel in Jefferson County",
+        "description": "Construction / Road Work : Contract crews will be installing dynamic message signs at the locations below on the specified dates for Kentucky\u2019s Wrong-Way Driving and Integrated Safety Technology System. This program is designed to detect and deter wrong-way incidents by alerting the wrong-way driver, other drivers, and emergency responders if a wrong-way driver enters the interstate. Sunday, Dec. 20, from 9 a.m. to 3 p.m.: There will be left lane closures on I-64 East and West at mile point 8.8 (near U.S. 60A (Lexington Road)). Stansell Electric is the prime contractor and Parsons Engineering is the lead designer for this project. The Kentucky Transportation Cabinet (KYTC) awarded the contract for the project, which is estimated to cost up to $9.5 million when complete. The project is funded by a $5.14 million federal grant to improve highway safety on interstates to prevent wrong-way crashes, along with a state match. Motorists should obey work zone traffic restrictions and plan ahead when traveling.",
+        "pubDate": "Sun, 20 Dec 2026 14:00:00 GMT",
+        "first_seen": "2026-12-20T17:47:52Z"
       }
     },
     {
