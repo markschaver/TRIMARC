@@ -19386,6 +19386,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.647456,
+          38.222946
+        ]
+      },
+      "properties": {
+        "incident_id": "316015",
+        "route": "I-264",
+        "mm_start": 17.2,
+        "mm_end": 17.2,
+        "title": "I-264 West at MM 17.2 At Taylorsville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : may be viewed on CCTV_05_264_0170",
+        "pubDate": "Mon, 21 Dec 2026 15:29:39 GMT",
+        "first_seen": "2026-12-21T15:58:29Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.645885,
           38.223663
         ]
