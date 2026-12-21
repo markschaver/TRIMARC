@@ -23106,6 +23106,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.620996,
+          38.244743
+        ]
+      },
+      "properties": {
+        "incident_id": "316046",
+        "route": "I-264",
+        "mm_start": 19.4,
+        "mm_end": 19.4,
+        "title": "I-264 West at MM 19.4 Just Past Shelbyville Rd. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0199",
+        "pubDate": "Mon, 21 Dec 2026 20:44:45 GMT",
+        "first_seen": "2026-12-21T22:55:58Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.620557,
           38.246151
         ]
@@ -44466,6 +44486,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.635169,
+          38.236001
+        ]
+      },
+      "properties": {
+        "incident_id": "316071",
+        "route": "I-64",
+        "mm_start": 11.6,
+        "mm_end": 11.6,
+        "title": "I-64 East at MM 11.6 Approaching I-264 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0114",
+        "pubDate": "Mon, 21 Dec 2026 22:14:34 GMT",
+        "first_seen": "2026-12-21T22:55:58Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.631626,
           38.236796
         ]
@@ -57259,6 +57299,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0238",
         "pubDate": "Wed, 21 Oct 2026 21:32:40 GMT",
         "first_seen": "2026-10-21T22:47:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.428386,
+          38.218727
+        ]
+      },
+      "properties": {
+        "incident_id": "316074",
+        "route": "I-64",
+        "mm_start": 23.1,
+        "mm_end": 23.1,
+        "title": "I-64 West at MM 23.1 Before I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0214",
+        "pubDate": "Mon, 21 Dec 2026 22:24:02 GMT",
+        "first_seen": "2026-12-21T22:55:58Z"
       }
     },
     {
