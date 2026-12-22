@@ -65786,6 +65786,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.713587,
+          38.149979
+        ]
+      },
+      "properties": {
+        "incident_id": "316116",
+        "route": "I-65",
+        "mm_start": 127.7,
+        "mm_end": 127.7,
+        "title": "I-65 South at MM 127.7 South of Fern Valley Rd in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_65_1267",
+        "pubDate": "Tue, 22 Dec 2026 10:45:15 GMT",
+        "first_seen": "2026-12-22T10:51:27Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.714348,
           38.151297
         ]
@@ -67379,6 +67399,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1283.",
         "pubDate": "Sat, 07 Nov 2026 19:10:20 GMT",
         "first_seen": "2026-11-07T19:38:00Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.720639,
+          38.163285
+        ]
+      },
+      "properties": {
+        "incident_id": "316113",
+        "route": "I-65",
+        "mm_start": 128.7,
+        "mm_end": 128.7,
+        "title": "I-65 North at MM 128.7 Area of Fern Valley Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1283",
+        "pubDate": "Tue, 22 Dec 2026 10:14:08 GMT",
+        "first_seen": "2026-12-22T10:51:27Z"
       }
     },
     {
@@ -72846,6 +72886,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.751435,
+          38.227885
+        ]
+      },
+      "properties": {
+        "incident_id": "316111",
+        "route": "I-65",
+        "mm_start": 134.0,
+        "mm_end": 134.0,
+        "title": "I-65 South at MM 134.0 Approaching Arthur St in Jefferson County",
+        "description": "Police Activity : May be viewed on CCTV_05_65_1344",
+        "pubDate": "Tue, 22 Dec 2026 08:44:02 GMT",
+        "first_seen": "2026-12-22T10:51:27Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.751183,
           38.229321
         ]
@@ -73159,26 +73219,6 @@
         "description": "Construction / Road Work : I-65 Central Corridor crews have completed enough work on the new Interstate 65 bridge over Kentucky Street/Brook Street to shift traffic back to its original configuration. Overnight ramp closures and lane restrictions are scheduled this weekend to complete the shift. Crews will be working in one direction, either northbound or southbound, at a time. Drivers had temporarily used southbound lanes for bi-directional travel on this section of the interstate. Friday, Dec. 4 at 9 p.m. through Monday, Dec. 7 at 6 a.m. One lane closed on southbound I-65 between Liberty and St. Catherine streets Schedules are subject to change due to weather conditions. Work to replace bridges over Kentucky Street/Brook Street and over Hill Street/CSX Rail Line/Burnett Avenue is on schedule for completion in March 2027. With most bridge deck work now complete, crews are continuing construction underneath I-65. Project information and updates can be found at I65CentralCorridor.com",
         "pubDate": "Sat, 05 Dec 2026 02:00:00 GMT",
         "first_seen": "2026-12-05T07:51:04Z"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -85.752014,
-          38.236368
-        ]
-      },
-      "properties": {
-        "incident_id": "316091",
-        "route": "I-65",
-        "mm_start": 134.6,
-        "mm_end": 134.6,
-        "title": "I-65 South at MM 134.6 Area of St. Catherine St. in Jefferson County",
-        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1344",
-        "pubDate": "Tue, 22 Dec 2026 00:41:57 GMT",
-        "first_seen": "2026-12-22T03:44:41Z"
       }
     },
     {
@@ -73679,6 +73719,26 @@
         "description": "Crash : May be viewed on CCTV_05_65_1356",
         "pubDate": "Fri, 30 Oct 2026 19:29:04 GMT",
         "first_seen": "2026-10-30T20:01:12Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.751045,
+          38.250427
+        ]
+      },
+      "properties": {
+        "incident_id": "316110",
+        "route": "I-65",
+        "mm_start": 135.6,
+        "mm_end": 135.6,
+        "title": "I-65 North at MM 135.6 Area of Broadway in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_65_1356",
+        "pubDate": "Tue, 22 Dec 2026 08:33:41 GMT",
+        "first_seen": "2026-12-22T10:51:27Z"
       }
     },
     {
