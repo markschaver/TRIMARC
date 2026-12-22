@@ -12746,6 +12746,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.70136,
+          38.19924
+        ]
+      },
+      "properties": {
+        "incident_id": "316156",
+        "route": "I-264",
+        "mm_start": 13.8,
+        "mm_end": 13.8,
+        "title": "I-264 East at MM 13.8 Just Past Poplar Level Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0133",
+        "pubDate": "Tue, 22 Dec 2026 17:49:48 GMT",
+        "first_seen": "2026-12-22T17:53:13Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.699695,
           38.199842
         ]
@@ -15939,6 +15959,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0156",
         "pubDate": "Thu, 10 Dec 2026 02:39:14 GMT",
         "first_seen": "2026-12-10T03:06:23Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.675179,
+          38.208745
+        ]
+      },
+      "properties": {
+        "incident_id": "316139",
+        "route": "I-264",
+        "mm_start": 15.4,
+        "mm_end": 15.4,
+        "title": "I-264 East at MM 15.4 Area of Bardstown Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0156",
+        "pubDate": "Tue, 22 Dec 2026 13:59:55 GMT",
+        "first_seen": "2026-12-22T17:53:13Z"
       }
     },
     {
