@@ -13786,6 +13786,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.694361,
+          38.200913
+        ]
+      },
+      "properties": {
+        "incident_id": "316204",
+        "route": "I-264",
+        "mm_start": 14.2,
+        "mm_end": 14.2,
+        "title": "I-264 West at MM 14.2 Area of Newburg rd in Jefferson County",
+        "description": "Crash : may be viewed on CCTV_05_264_0145",
+        "pubDate": "Tue, 22 Dec 2026 22:30:37 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.692557,
           38.201221
         ]
@@ -23466,6 +23486,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.620119,
+          38.247559
+        ]
+      },
+      "properties": {
+        "incident_id": "316172",
+        "route": "I-264",
+        "mm_start": 19.6,
+        "mm_end": 19.6,
+        "title": "I-264 East at MM 19.6 Area of Shelbyville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0199",
+        "pubDate": "Tue, 22 Dec 2026 20:03:38 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.619683,
           38.248966
         ]
@@ -26719,6 +26759,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0117.",
         "pubDate": "Mon, 02 Nov 2026 15:00:43 GMT",
         "first_seen": "2026-11-02T15:13:22Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.51983,
+          38.167439
+        ]
+      },
+      "properties": {
+        "incident_id": "316176",
+        "route": "I-265",
+        "mm_start": 11.2,
+        "mm_end": 11.2,
+        "title": "I-265 East at MM 11.2 Approaching Preston Hwy. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0117",
+        "pubDate": "Tue, 22 Dec 2026 20:17:56 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
       }
     },
     {
@@ -34339,6 +34399,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0268",
         "pubDate": "Thu, 05 Nov 2026 16:06:58 GMT",
         "first_seen": "2026-11-05T16:41:02Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.624767,
+          38.327007
+        ]
+      },
+      "properties": {
+        "incident_id": "316208",
+        "route": "I-265",
+        "mm_start": 27.0,
+        "mm_end": 27.0,
+        "title": "I-265 South at MM 27.0 Area of Shelbyville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0268",
+        "pubDate": "Tue, 22 Dec 2026 22:44:12 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
       }
     },
     {
@@ -45606,6 +45686,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.605816,
+          38.231883
+        ]
+      },
+      "properties": {
+        "incident_id": "316198",
+        "route": "I-64",
+        "mm_start": 13.3,
+        "mm_end": 13.3,
+        "title": "I-64 West at MM 13.3 Approaching I-264 (east end) in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0131",
+        "pubDate": "Tue, 22 Dec 2026 21:44:22 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.604085,
           38.231346
         ]
@@ -45819,6 +45919,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0138",
         "pubDate": "Tue, 27 Oct 2026 21:07:10 GMT",
         "first_seen": "2026-10-27T22:30:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.604085,
+          38.231346
+        ]
+      },
+      "properties": {
+        "incident_id": "316199",
+        "route": "I-64",
+        "mm_start": 13.4,
+        "mm_end": 13.4,
+        "title": "I-64 East at MM 13.4 Just Past I-264 (east end) in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0138",
+        "pubDate": "Tue, 22 Dec 2026 21:50:10 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
       }
     },
     {
@@ -72059,6 +72179,26 @@
         "description": "Construction / Road Work : Ramp and lane restrictions are scheduled this Saturday, Dec. 19 as progress continues on the I-65 Central Corridor. Saturday, Dec. 19 | 6 a.m. to 5 p.m. (Rain Date of Sunday, Dec. 20) Northbound I-65 reduced to one lane between Eastern Parkway and Woodbine Street Floyd street rolling slowdowns in both directions between Broadway and Jefferson Street Signed detour and flaggers to direct local traffic Crews are completing striping work and updating pavement markings. Drivers should slow down, avoid distractions, and watch for crews working in the area.",
         "pubDate": "Sat, 19 Dec 2026 15:45:55 GMT",
         "first_seen": "2026-12-19T19:37:30Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.752539,
+          38.213527
+        ]
+      },
+      "properties": {
+        "incident_id": "316207",
+        "route": "I-65",
+        "mm_start": 133.0,
+        "mm_end": 133.0,
+        "title": "I-65 North at MM 133.0 Area of Eastern Pkwy. in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_65_1330",
+        "pubDate": "Tue, 22 Dec 2026 22:41:15 GMT",
+        "first_seen": "2026-12-22T22:51:05Z"
       }
     },
     {
