@@ -16526,6 +16526,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.670722,
+          38.211321
+        ]
+      },
+      "properties": {
+        "incident_id": "316096",
+        "route": "I-264",
+        "mm_start": 15.7,
+        "mm_end": 15.7,
+        "title": "I-264 East at MM 15.7 Area of Bardstown Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0156",
+        "pubDate": "Tue, 22 Dec 2026 02:21:52 GMT",
+        "first_seen": "2026-12-22T03:44:41Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.669205,
           38.212139
         ]
@@ -32519,6 +32539,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0231",
         "pubDate": "Tue, 21 Jul 2026 11:45:18 GMT",
         "first_seen": "2026-07-21T12:14:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.579244,
+          38.313563
+        ]
+      },
+      "properties": {
+        "incident_id": "316100",
+        "route": "I-265",
+        "mm_start": 24.3,
+        "mm_end": 24.3,
+        "title": "I-265 South at MM 24.3 Area of I-64 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0256",
+        "pubDate": "Tue, 22 Dec 2026 03:00:02 GMT",
+        "first_seen": "2026-12-22T03:44:41Z"
       }
     },
     {
@@ -73126,6 +73166,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.752014,
+          38.236368
+        ]
+      },
+      "properties": {
+        "incident_id": "316091",
+        "route": "I-65",
+        "mm_start": 134.6,
+        "mm_end": 134.6,
+        "title": "I-65 South at MM 134.6 Area of St. Catherine St. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1344",
+        "pubDate": "Tue, 22 Dec 2026 00:41:57 GMT",
+        "first_seen": "2026-12-22T03:44:41Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.752716,
           38.237695
         ]
@@ -79699,6 +79759,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0082 May be viewed on CCTV_05_71_0089",
         "pubDate": "Mon, 30 Nov 2026 20:48:22 GMT",
         "first_seen": "2026-11-30T23:35:07Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.601773,
+          38.304735
+        ]
+      },
+      "properties": {
+        "incident_id": "316092",
+        "route": "I-71",
+        "mm_start": 7.8,
+        "mm_end": 7.8,
+        "title": "I-71 North at MM 7.8 Before I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0074",
+        "pubDate": "Tue, 22 Dec 2026 01:01:14 GMT",
+        "first_seen": "2026-12-22T03:44:41Z"
       }
     },
     {
