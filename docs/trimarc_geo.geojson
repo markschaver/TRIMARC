@@ -4546,6 +4546,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.829763,
+          38.188591
+        ]
+      },
+      "properties": {
+        "incident_id": "316249",
+        "route": "I-264",
+        "mm_start": 6.5,
+        "mm_end": 6.5,
+        "title": "I-264 West at MM 6.5 West of Dixie Hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0065",
+        "pubDate": "Wed, 23 Dec 2026 09:50:24 GMT",
+        "first_seen": "2026-12-23T10:09:15Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.828669,
           38.187435
         ]
