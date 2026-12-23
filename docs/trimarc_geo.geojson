@@ -19526,6 +19526,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.647456,
+          38.222946
+        ]
+      },
+      "properties": {
+        "incident_id": "316276",
+        "route": "I-264",
+        "mm_start": 17.2,
+        "mm_end": 17.2,
+        "title": "I-264 West at MM 17.2 Approaching Taylorsville Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0170",
+        "pubDate": "Wed, 23 Dec 2026 15:58:31 GMT",
+        "first_seen": "2026-12-23T17:21:19Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.645885,
           38.223663
         ]
@@ -79259,6 +79279,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0074",
         "pubDate": "Tue, 10 Nov 2026 21:17:49 GMT",
         "first_seen": "2026-11-10T21:52:57Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.615082,
+          38.300273
+        ]
+      },
+      "properties": {
+        "incident_id": "316277",
+        "route": "I-71",
+        "mm_start": 7.0,
+        "mm_end": 7.0,
+        "title": "I-71 South at MM 7.0 Area of Babrbour Lane in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_71_0074",
+        "pubDate": "Wed, 23 Dec 2026 16:13:34 GMT",
+        "first_seen": "2026-12-23T17:21:19Z"
       }
     },
     {
