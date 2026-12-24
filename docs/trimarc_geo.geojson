@@ -12706,6 +12706,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.702939,
+          38.198495
+        ]
+      },
+      "properties": {
+        "incident_id": "316345",
+        "route": "I-264",
+        "mm_start": 13.7,
+        "mm_end": 13.7,
+        "title": "I-264 West at MM 13.7 Area of Poplar Level rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : may be viewed on CCTV_05_264_0133",
+        "pubDate": "Thu, 24 Dec 2026 00:56:30 GMT",
+        "first_seen": "2026-12-24T02:40:32Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.70136,
           38.19924
         ]
@@ -18219,6 +18239,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0156.",
         "pubDate": "Sun, 20 Dec 2026 12:57:09 GMT",
         "first_seen": "2026-12-20T13:10:44Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.65699,
+          38.218526
+        ]
+      },
+      "properties": {
+        "incident_id": "316350",
+        "route": "I-264",
+        "mm_start": 16.6,
+        "mm_end": 16.6,
+        "title": "I-264 East at MM 16.6 Area of Taylorsville Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0170",
+        "pubDate": "Thu, 24 Dec 2026 01:47:27 GMT",
+        "first_seen": "2026-12-24T02:40:32Z"
       }
     },
     {
@@ -28799,6 +28839,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0135",
         "pubDate": "Sat, 07 Nov 2026 01:18:32 GMT",
         "first_seen": "2026-11-07T02:13:17Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.508256,
+          38.194871
+        ]
+      },
+      "properties": {
+        "incident_id": "316351",
+        "route": "I-265",
+        "mm_start": 13.3,
+        "mm_end": 13.3,
+        "title": "I-265 West at MM 13.3 Just Past Smyrna Pkwy. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0135",
+        "pubDate": "Thu, 24 Dec 2026 01:51:22 GMT",
+        "first_seen": "2026-12-24T02:40:32Z"
       }
     },
     {
@@ -65986,6 +66046,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.712164,
+          38.14731
+        ]
+      },
+      "properties": {
+        "incident_id": "316338",
+        "route": "I-65",
+        "mm_start": 127.5,
+        "mm_end": 127.5,
+        "title": "I-65 South at MM 127.5 Area of Outer Loop in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_65_1267",
+        "pubDate": "Wed, 23 Dec 2026 23:43:27 GMT",
+        "first_seen": "2026-12-24T02:40:32Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.712862,
           38.14865
         ]
@@ -82719,6 +82799,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0103.",
         "pubDate": "Sat, 28 Nov 2026 18:48:16 GMT",
         "first_seen": "2026-11-28T21:14:45Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.557695,
+          38.321641
+        ]
+      },
+      "properties": {
+        "incident_id": "316344",
+        "route": "I-71",
+        "mm_start": 10.5,
+        "mm_end": 10.5,
+        "title": "I-71 South at MM 10.5 Area of Brownsboro Rd in Jefferson County",
+        "description": "Crash : metrosafe advises of a crash in the area.",
+        "pubDate": "Thu, 24 Dec 2026 00:33:04 GMT",
+        "first_seen": "2026-12-24T02:40:32Z"
       }
     },
     {
