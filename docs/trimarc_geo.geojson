@@ -4406,6 +4406,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.830584,
+          38.191376
+        ]
+      },
+      "properties": {
+        "incident_id": "316428",
+        "route": "I-264",
+        "mm_start": 6.3,
+        "mm_end": 6.3,
+        "title": "I-264 West at MM 6.3 Just Past Dixie Hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0065",
+        "pubDate": "Thu, 24 Dec 2026 21:30:33 GMT",
+        "first_seen": "2026-12-24T21:52:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.830417,
           38.189943
         ]
@@ -21106,6 +21126,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.637981,
+          38.2273
+        ]
+      },
+      "properties": {
+        "incident_id": "316412",
+        "route": "I-264",
+        "mm_start": 17.8,
+        "mm_end": 17.8,
+        "title": "I-264 West at MM 17.8 Just Past Taylorsville Rd. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0170",
+        "pubDate": "Thu, 24 Dec 2026 19:45:10 GMT",
+        "first_seen": "2026-12-24T21:52:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.636448,
           38.228117
         ]
@@ -27899,6 +27939,26 @@
         "description": "Crash : May be viewed on CCTV_05_265_0117",
         "pubDate": "Fri, 16 Oct 2026 17:20:00 GMT",
         "first_seen": "2026-10-16T18:41:20Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.512422,
+          38.177293
+        ]
+      },
+      "properties": {
+        "incident_id": "316415",
+        "route": "I-265",
+        "mm_start": 12.0,
+        "mm_end": 12.0,
+        "title": "I-265 West at MM 12.0 Approaching Preston Hwy. in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0117",
+        "pubDate": "Thu, 24 Dec 2026 19:53:23 GMT",
+        "first_seen": "2026-12-24T21:52:53Z"
       }
     },
     {
@@ -55606,6 +55666,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.466663,
+          38.221365
+        ]
+      },
+      "properties": {
+        "incident_id": "316429",
+        "route": "I-64",
+        "mm_start": 21.0,
+        "mm_end": 21.0,
+        "title": "I-64 East at MM 21.0 East of I-265 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0214",
+        "pubDate": "Thu, 24 Dec 2026 21:37:57 GMT",
+        "first_seen": "2026-12-24T21:52:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.464834,
           38.221306
         ]
@@ -63826,6 +63906,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.703461,
+          38.131349
+        ]
+      },
+      "properties": {
+        "incident_id": "316431",
+        "route": "I-65",
+        "mm_start": 126.3,
+        "mm_end": 126.3,
+        "title": "I-65 North at MM 126.3 Approaching Outer Loop in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1267",
+        "pubDate": "Thu, 24 Dec 2026 21:45:47 GMT",
+        "first_seen": "2026-12-24T21:52:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.704214,
           38.132674
         ]
@@ -64099,6 +64199,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1267",
         "pubDate": "Wed, 25 Nov 2026 20:31:57 GMT",
         "first_seen": "2026-11-25T20:35:21Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.704969,
+          38.133993
+        ]
+      },
+      "properties": {
+        "incident_id": "316432",
+        "route": "I-65",
+        "mm_start": 126.5,
+        "mm_end": 126.5,
+        "title": "I-65 South at MM 126.5 Just Past Outer Loop in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1267",
+        "pubDate": "Thu, 24 Dec 2026 21:47:07 GMT",
+        "first_seen": "2026-12-24T21:52:53Z"
       }
     },
     {
