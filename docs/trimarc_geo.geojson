@@ -32566,6 +32566,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.563912,
+          38.305645
+        ]
+      },
+      "properties": {
+        "incident_id": "316450",
+        "route": "I-265",
+        "mm_start": 23.3,
+        "mm_end": 23.3,
+        "title": "I-265 North at MM 23.3 Area of Taylorsville Rd in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_265_0231",
+        "pubDate": "Fri, 25 Dec 2026 02:08:49 GMT",
+        "first_seen": "2026-12-25T02:15:46Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.565593,
           38.306237
         ]
@@ -35039,6 +35059,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0268",
         "pubDate": "Mon, 17 Aug 2026 15:32:37 GMT",
         "first_seen": "2026-08-17T15:41:11Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.63727,
+          38.337647
+        ]
+      },
+      "properties": {
+        "incident_id": "316448",
+        "route": "I-265",
+        "mm_start": 28.0,
+        "mm_end": 28.0,
+        "title": "I-265 South at MM 28.0 Area of Aiken rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0268 May be viewed on CCTV_05_265_0287",
+        "pubDate": "Fri, 25 Dec 2026 01:40:07 GMT",
+        "first_seen": "2026-12-25T02:15:46Z"
       }
     },
     {
@@ -71039,6 +71079,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1307.",
         "pubDate": "Sun, 06 Dec 2026 20:51:30 GMT",
         "first_seen": "2026-12-06T21:18:15Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.726768,
+          38.187547
+        ]
+      },
+      "properties": {
+        "incident_id": "316446",
+        "route": "I-65",
+        "mm_start": 130.5,
+        "mm_end": 130.5,
+        "title": "I-65 North at MM 130.5 Area of I-264 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1313",
+        "pubDate": "Fri, 25 Dec 2026 00:27:43 GMT",
+        "first_seen": "2026-12-25T02:15:46Z"
       }
     },
     {
