@@ -28946,6 +28946,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.508256,
+          38.194871
+        ]
+      },
+      "properties": {
+        "incident_id": "316463",
+        "route": "I-265",
+        "mm_start": 13.3,
+        "mm_end": 13.3,
+        "title": "I-265 West at MM 13.3 Area of Smyrna Pkwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0135",
+        "pubDate": "Fri, 25 Dec 2026 08:24:06 GMT",
+        "first_seen": "2026-12-25T09:22:05Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.508033,
           38.196309
         ]
