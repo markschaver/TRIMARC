@@ -75446,6 +75446,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.742274,
+          38.263713
+        ]
+      },
+      "properties": {
+        "incident_id": "316571",
+        "route": "I-65",
+        "mm_start": 136.8,
+        "mm_end": 136.8,
+        "title": "I-65 South at MM 136.8 On The Kennedy Bridge in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1368",
+        "pubDate": "Sun, 27 Dec 2026 20:27:54 GMT",
+        "first_seen": "2026-12-27T21:03:33Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.743018,
           38.265018
         ]
