@@ -35406,6 +35406,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.641013,
+          38.340854
+        ]
+      },
+      "properties": {
+        "incident_id": "316605",
+        "route": "I-265",
+        "mm_start": 28.3,
+        "mm_end": 28.3,
+        "title": "I-265 South at MM 28.3 Area of Old Henry Road in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0268",
+        "pubDate": "Mon, 28 Dec 2026 18:25:23 GMT",
+        "first_seen": "2026-12-28T19:06:36Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.642254,
           38.341918
         ]
@@ -47039,6 +47059,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0138",
         "pubDate": "Mon, 16 Nov 2026 21:55:40 GMT",
         "first_seen": "2026-11-16T23:24:01Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.593736,
+          38.228041
+        ]
+      },
+      "properties": {
+        "incident_id": "316610",
+        "route": "I-64",
+        "mm_start": 14.0,
+        "mm_end": 14.0,
+        "title": "I-64 East at MM 14.0 Approaching Hurstbourne Ln. in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_64_0150.",
+        "pubDate": "Mon, 28 Dec 2026 18:31:54 GMT",
+        "first_seen": "2026-12-28T19:06:36Z"
       }
     },
     {
