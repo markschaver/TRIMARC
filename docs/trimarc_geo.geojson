@@ -28126,6 +28126,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.511108,
+          38.178303
+        ]
+      },
+      "properties": {
+        "incident_id": "316744",
+        "route": "I-265",
+        "mm_start": 12.1,
+        "mm_end": 12.1,
+        "title": "I-265 West at MM 12.1 Area of Preston hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be vieweed on CCTV_05_265_0117",
+        "pubDate": "Tue, 29 Dec 2026 22:10:02 GMT",
+        "first_seen": "2026-12-29T23:16:34Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.50982,
           38.179335
         ]
@@ -40499,6 +40519,26 @@
         "description": "Crash : May be viewed on camera CCTV_05_64_0054.",
         "pubDate": "Mon, 02 Nov 2026 04:38:05 GMT",
         "first_seen": "2026-11-02T05:46:00Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.738461,
+          38.259469
+        ]
+      },
+      "properties": {
+        "incident_id": "316723",
+        "route": "I-64",
+        "mm_start": 5.4,
+        "mm_end": 5.4,
+        "title": "I-64 West at MM 5.4 Approaching I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0053",
+        "pubDate": "Tue, 29 Dec 2026 19:56:15 GMT",
+        "first_seen": "2026-12-29T23:16:34Z"
       }
     },
     {
@@ -64726,6 +64766,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.704969,
+          38.133993
+        ]
+      },
+      "properties": {
+        "incident_id": "316746",
+        "route": "I-65",
+        "mm_start": 126.5,
+        "mm_end": 126.5,
+        "title": "I-65 North at MM 126.5 Area of Outer Loop in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05-65_1267",
+        "pubDate": "Tue, 29 Dec 2026 22:17:35 GMT",
+        "first_seen": "2026-12-29T23:16:34Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.705716,
           38.135313
         ]
@@ -80346,6 +80406,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.611475,
+          38.300817
+        ]
+      },
+      "properties": {
+        "incident_id": "316736",
+        "route": "I-71",
+        "mm_start": 7.2,
+        "mm_end": 7.2,
+        "title": "I-71 South at MM 7.2 Area of Barbour Lane in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0074",
+        "pubDate": "Tue, 29 Dec 2026 21:35:22 GMT",
+        "first_seen": "2026-12-29T23:16:34Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.609681,
           38.30113
         ]
@@ -80459,6 +80539,26 @@
         "description": "Freeway Maintenance : May be viewed on CCTV_05_71_0074.",
         "pubDate": "Sat, 12 Sep 2026 15:43:51 GMT",
         "first_seen": "2026-09-12T16:19:59Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.609681,
+          38.30113
+        ]
+      },
+      "properties": {
+        "incident_id": "316750",
+        "route": "I-71",
+        "mm_start": 7.3,
+        "mm_end": 7.3,
+        "title": "I-71 North at MM 7.3 Area of Babour lane in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_71_0074",
+        "pubDate": "Tue, 29 Dec 2026 23:12:32 GMT",
+        "first_seen": "2026-12-29T23:16:34Z"
       }
     },
     {
