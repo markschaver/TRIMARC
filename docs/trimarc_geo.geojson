@@ -6786,6 +6786,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.771335,
+          38.18962
+        ]
+      },
+      "properties": {
+        "incident_id": "316622",
+        "route": "I-264",
+        "mm_start": 9.8,
+        "mm_end": 9.8,
+        "title": "I-264 West at MM 9.8 Area of Southern Pkwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0093",
+        "pubDate": "Mon, 28 Dec 2026 20:30:07 GMT",
+        "first_seen": "2026-12-29T02:26:07Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.769499,
           38.189707
         ]
@@ -28086,6 +28106,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.511108,
+          38.178303
+        ]
+      },
+      "properties": {
+        "incident_id": "316674",
+        "route": "I-265",
+        "mm_start": 12.1,
+        "mm_end": 12.1,
+        "title": "I-265 East at MM 12.1 Area of Preston hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0117",
+        "pubDate": "Tue, 29 Dec 2026 02:10:01 GMT",
+        "first_seen": "2026-12-29T02:26:07Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.50982,
           38.179335
         ]
@@ -32739,6 +32779,26 @@
         "description": "Construction / Road Work : The Kentucky Transportation Cabinet (KYTC) advises motorists of overnight alternating lane closures on Interstate 265 (Gene Snyder Freeway) beginning tonight, Nov. 23, in Louisville, as part of the $1.9 million project announced in August to establish consistent interstate route and exit numbering from Louisville into Southern Indiana [links-1.govdelivery.com]. Beginning at 9 p.m. tonight, Nov. 23, through 5 a.m. on Tuesday, Nov. 24, overnight alternating lane closures will be in place between mile point 23.40 (near KY 155 (Taylorsville Road)) and mile point 24.51 (near the I-64 and I-265 interchange). Additionally, overnight alternating lane closures will be in place between mile point 23.40 (near KY 155 (Taylorsville Road)) and mile point 24.51 (near the I-64 and I-265 interchange) from 9 p.m. on Tuesday, Nov. 24, to 5 a.m. on Wednesday, Nov. 25. Additional lane, shoulder, and ramp closures will be necessary to replace signage in project areas as work progresses. Details regarding upcoming traffic impacts will be shared when available. The project is expected to be completed by the Summer of 2027. Motorists should obey work zone traffic restrictions and plan ahead when traveling.",
         "pubDate": "Tue, 24 Nov 2026 02:00:00 GMT",
         "first_seen": "2026-11-24T06:05:35Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.565593,
+          38.306237
+        ]
+      },
+      "properties": {
+        "incident_id": "316675",
+        "route": "I-265",
+        "mm_start": 23.4,
+        "mm_end": 23.4,
+        "title": "I-265 North at MM 23.4 Area of Taylorsville rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0231",
+        "pubDate": "Tue, 29 Dec 2026 02:15:10 GMT",
+        "first_seen": "2026-12-29T02:26:07Z"
       }
     },
     {
@@ -50839,6 +50899,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0189.",
         "pubDate": "Sun, 26 Jul 2026 15:22:19 GMT",
         "first_seen": "2026-07-26T15:40:03Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.525281,
+          38.223276
+        ]
+      },
+      "properties": {
+        "incident_id": "316673",
+        "route": "I-64",
+        "mm_start": 17.8,
+        "mm_end": 17.8,
+        "title": "I-64 West at MM 17.8 Before Blakenbaker Pkwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0189",
+        "pubDate": "Tue, 29 Dec 2026 01:42:49 GMT",
+        "first_seen": "2026-12-29T02:26:07Z"
       }
     },
     {
