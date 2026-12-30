@@ -33926,6 +33926,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.603776,
+          38.318772
+        ]
+      },
+      "properties": {
+        "incident_id": "316764",
+        "route": "I-265",
+        "mm_start": 25.7,
+        "mm_end": 25.7,
+        "title": "I-265 South at MM 25.7 Area of I-64 in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_265_0256",
+        "pubDate": "Wed, 30 Dec 2026 03:31:53 GMT",
+        "first_seen": "2026-12-30T03:39:53Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.605598,
           38.318992
         ]
@@ -47459,6 +47479,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0150.",
         "pubDate": "Sat, 26 Sep 2026 19:54:03 GMT",
         "first_seen": "2026-09-26T20:51:09Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.59029,
+          38.226965
+        ]
+      },
+      "properties": {
+        "incident_id": "316763",
+        "route": "I-64",
+        "mm_start": 14.2,
+        "mm_end": 14.2,
+        "title": "I-64 East at MM 14.2 Approaching Hurstbourne Pkwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0150",
+        "pubDate": "Wed, 30 Dec 2026 03:29:18 GMT",
+        "first_seen": "2026-12-30T03:39:53Z"
       }
     },
     {
