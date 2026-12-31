@@ -37466,6 +37466,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.797943,
+          38.277058
+        ]
+      },
+      "properties": {
+        "incident_id": "316906",
+        "route": "I-64",
+        "mm_start": 1.6,
+        "mm_end": 1.6,
+        "title": "I-64 West at MM 1.6 Area of I-264 W/E in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_64_0012",
+        "pubDate": "Thu, 31 Dec 2026 13:55:29 GMT",
+        "first_seen": "2026-12-31T14:50:29Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.796156,
           38.276791
         ]
