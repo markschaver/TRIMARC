@@ -27266,6 +27266,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.519077,
+          38.168761
+        ]
+      },
+      "properties": {
+        "incident_id": "316928",
+        "route": "I-265",
+        "mm_start": 11.3,
+        "mm_end": 11.3,
+        "title": "I-265 East at MM 11.3 Before Preston Hwy in Jefferson County",
+        "description": "Crash : May be viewed on CCTV_05_265_0117",
+        "pubDate": "Thu, 31 Dec 2026 20:44:14 GMT",
+        "first_seen": "2026-12-31T21:15:02Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.518327,
           38.170082
         ]
@@ -74279,6 +74299,26 @@
         "description": "Police Activity : May be viewed on CCTV_05_65_1344",
         "pubDate": "Tue, 22 Dec 2026 08:44:02 GMT",
         "first_seen": "2026-12-22T10:51:27Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.751435,
+          38.227885
+        ]
+      },
+      "properties": {
+        "incident_id": "316922",
+        "route": "I-65",
+        "mm_start": 134.0,
+        "mm_end": 134.0,
+        "title": "I-65 South at MM 134.0 Area of East Magnolia Ave in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1344",
+        "pubDate": "Thu, 31 Dec 2026 20:06:49 GMT",
+        "first_seen": "2026-12-31T21:15:02Z"
       }
     },
     {
