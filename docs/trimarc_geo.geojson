@@ -32386,6 +32386,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.554349,
+          38.301419
+        ]
+      },
+      "properties": {
+        "incident_id": "316836",
+        "route": "I-265",
+        "mm_start": 22.7,
+        "mm_end": 22.7,
+        "title": "I-265 South at MM 22.7 Area of taylorsville rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_265_0231",
+        "pubDate": "Wed, 30 Dec 2026 22:40:09 GMT",
+        "first_seen": "2026-12-31T00:05:55Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.555783,
           38.302324
         ]
@@ -55666,6 +55686,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.470321,
+          38.221483
+        ]
+      },
+      "properties": {
+        "incident_id": "316818",
+        "route": "I-64",
+        "mm_start": 20.8,
+        "mm_end": 20.8,
+        "title": "I-64 East at MM 20.8 Area of Beckley Creek Pkwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_64_0238",
+        "pubDate": "Wed, 30 Dec 2026 20:17:19 GMT",
+        "first_seen": "2026-12-31T00:05:55Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.468492,
           38.221424
         ]
@@ -72219,6 +72259,26 @@
         "description": "Crash : May be viewed on CCTV_05_65_1313",
         "pubDate": "Wed, 26 Aug 2026 17:55:00 GMT",
         "first_seen": "2026-08-26T18:17:45Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.734647,
+          38.200379
+        ]
+      },
+      "properties": {
+        "incident_id": "316844",
+        "route": "I-65",
+        "mm_start": 131.5,
+        "mm_end": 131.5,
+        "title": "I-65 North at MM 131.5 Area of Preston hwy in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1317",
+        "pubDate": "Wed, 30 Dec 2026 23:45:16 GMT",
+        "first_seen": "2026-12-31T00:05:55Z"
       }
     },
     {
