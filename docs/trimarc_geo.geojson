@@ -8466,6 +8466,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -85.740199,
+          38.189592
+        ]
+      },
+      "properties": {
+        "incident_id": "316853",
+        "route": "I-264",
+        "mm_start": 11.5,
+        "mm_end": 11.5,
+        "title": "I-264 East at MM 11.5 Before I-65 in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0116",
+        "pubDate": "Thu, 31 Dec 2026 01:30:19 GMT",
+        "first_seen": "2026-12-31T06:26:50Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -85.738366,
           38.189701
         ]
@@ -25559,6 +25579,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0221",
         "pubDate": "Thu, 08 Oct 2026 23:38:43 GMT",
         "first_seen": "2026-10-08T23:58:52Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.63863,
+          38.282083
+        ]
+      },
+      "properties": {
+        "incident_id": "316848",
+        "route": "I-264",
+        "mm_start": 22.3,
+        "mm_end": 22.3,
+        "title": "I-264 West at MM 22.3 Area of Brownsboro Rd in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_264_0221",
+        "pubDate": "Thu, 31 Dec 2026 00:26:25 GMT",
+        "first_seen": "2026-12-31T06:26:50Z"
       }
     },
     {
@@ -70079,6 +70119,26 @@
         "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1297.",
         "pubDate": "Tue, 08 Sep 2026 14:58:36 GMT",
         "first_seen": "2026-09-08T15:20:56Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.720478,
+          38.170527
+        ]
+      },
+      "properties": {
+        "incident_id": "316862",
+        "route": "I-65",
+        "mm_start": 129.2,
+        "mm_end": 129.2,
+        "title": "I-65 South at MM 129.2 South of Grade Ln in Jefferson County",
+        "description": "Disabled Vehicle-Occupied : May be viewed on CCTV_05_65_1297",
+        "pubDate": "Thu, 31 Dec 2026 04:11:36 GMT",
+        "first_seen": "2026-12-31T06:26:50Z"
       }
     },
     {
